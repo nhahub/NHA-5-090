@@ -1,0 +1,1550 @@
+{
+  "source": "https://gem.eg/en/collection/",
+  "retrieved_at": "2026-11-27T09:11:10.325Z",
+  "count": 19,
+  "artefacts": [
+    {
+      "artefact_id": "gem-00001",
+      "slug": "colossal-statue-of-ramesses-ii",
+      "gem_number": 1,
+      "name": {
+        "en": "Colossal Statue of Ramesses II",
+        "ar": "تمثال حجرى ضخم للملك رمسيس الثاني"
+      },
+      "alternative_names": {
+        "en": [],
+        "ar": []
+      },
+      "gallery": {
+        "gallery_id": "gal-02",
+        "en": "Grand Hall",
+        "ar": "البهو العظيم"
+      },
+      "era": {
+        "era_id": "new-kingdom",
+        "en": "New Kingdom",
+        "ar": "الدولة الحديثة"
+      },
+      "dynasty": {
+        "number": 19,
+        "ar": "التاسعة عشرة"
+      },
+      "provenance": {
+        "region": {
+          "en": "Memphis",
+          "ar": "منف"
+        },
+        "area": {
+          "en": "Mit Rahina",
+          "ar": "ميت رهينة"
+        }
+      },
+      "material": {
+        "en": "Granite",
+        "ar": "الجرانيت"
+      },
+      "dimensions": {
+        "height_cm": 1135.0,
+        "width_cm": 180.0
+      },
+      "description": {
+        "en": "Then as now, this giant statue reflects the power and richness of King Ramesses II. It originally stood outside the main temple of god Ptah at Memphis, guarding its sacred inner space. For many years, the statue was thought of as a god listening to the prayers of the devout and receiving their offerings. Two royal children, Prince Khaemwaset and Princess Bintanath are carved behind the king’s legs.",
+        "ar": "يُظهر هذا التمثال العملاق عظمة الملك رمسيس الثاني. شُيد هذا التمثال فى الأصل خارج المعبد الرئيسي للإله بتاح بمدينة منف العاصمة القديمة لمصر. ويظهر خلف ساقي الملك نقش يصور اثنين من أبنائه هما الأمير خع -ام - واست والأميرة بنت-عنات"
+      },
+      "images": [
+        {
+          "local_path": "images/gem/artefacts/gem-00001_colossal-statue-of-ramesses-ii_1.jpg",
+          "source_url": "https://cdn.gem.eg/media/3464/colossal-statue-of-ramesses-ii.jpeg",
+          "alt": {
+            "en": "Colossal Statue of Ramesses II",
+            "ar": "تمثال حجرى ضخم للملك رمسيس الثاني"
+          }
+        }
+      ],
+      "is_collection_highlight": false,
+      "source_url": {
+        "en": "https://gem.eg/en/collection/artefacts/colossal-statue-of-ramesses-ii",
+        "ar": "https://gem.eg/ar/collection/artefacts/colossal-statue-of-ramesses-ii"
+      },
+      "governance": {
+        "source": "Grand Egyptian Museum official website (gem.eg)",
+        "publisher": "Grand Egyptian Museum",
+        "approval_status": "Draft",
+        "language_status": {
+          "en": "available",
+          "ar": "available"
+        },
+        "owner_reviewer": null,
+        "updated_at": "2026-11-27",
+        "rights": "© Grand Egyptian Museum. No open licence stated; for internal project use. Confirm reuse rights before public release."
+      }
+    },
+    {
+      "artefact_id": "gem-00008",
+      "slug": "the-golden-burial-mask-of-tutankhamun",
+      "gem_number": 8,
+      "name": {
+        "en": "The Golden Burial Mask of Tutankhamun",
+        "ar": "قناع الدفن الذهبي للملك توت عنخ آمون"
+      },
+      "alternative_names": {
+        "en": [
+          "Golden Burial Mask"
+        ],
+        "ar": [
+          "قناع الدفن الذهبي"
+        ]
+      },
+      "gallery": {
+        "gallery_id": "gal-04",
+        "en": "Tutankhamun Galleries",
+        "ar": "قاعات عرض كنوز توت عنخ آمون"
+      },
+      "era": {
+        "era_id": "new-kingdom",
+        "en": "New Kingdom",
+        "ar": "الدولة الحديثة"
+      },
+      "dynasty": {
+        "number": null,
+        "ar": null
+      },
+      "provenance": {
+        "region": {
+          "en": "Upper Egypt",
+          "ar": "مصر العليا"
+        },
+        "area": {
+          "en": "Luxor",
+          "ar": "الأقصر"
+        }
+      },
+      "material": {
+        "en": "Gold - Glass - Lapis-Lazuli - Obsidian - Carnelian - Faience - Quartzite",
+        "ar": "ذهب - زجاج - اللازورد - الأوبسيديان - عقيق - الفاينس - الكوارتزيت"
+      },
+      "dimensions": {
+        "width_cm": 39.3
+      },
+      "description": {
+        "en": "This mask of solid gold is one of the most famous objects in the world. It was found placed over the head and shoulders of Tutankhamun’s mummified remains. The king is made to look like the god Osiris, ruler of the underworld, and the sun god Re whose body was made of gold and hair of lapis lazuli. At the same time, this is a perfect version of Tutankhamun’s face, recognisable from his coffins, statues and temple reliefs. An inscription on the back provides further protection by identifying parts of the mask with different gods ‘Your forehead is Anubis, your right eye is the night boat (of Re), your left eye is the day boat, your eyebrows are in the company of nine gods’.",
+        "ar": "يعتبر قناع الملك توت عنخ آمون المصنوع من الذهب أحد أشهر القطع الأثرية في العالم. عُثِر عليه موضوعًا على رأس وكتفي مومياء الملك (توت عنخ أمون)؛ ليبدو الملك كما لو كان (أوزير) حاكم العالم الآخر، و(رع) معبود الشمس، جسده مصنوع من الذهب، وشعره من اللازورد. يُعدّ القناع نسخة مثالية من ملامح وجه الملك المعروفة من خلال التوابيت والتماثيل ومناظر المعابد الخاصة به. يوفر النقش الموجود على ظهر القناع مزيدًا من الحماية لرأس الملك من خلال تعريف أجزاءه بآلهة مختلفة حيث يقرأ: \" جبهتك أنوبيس، عينك اليمنى قارب (رع) الليلي، وعينك اليسرى قارب النهار، وحاجباك في معية التاسوع\"."
+      },
+      "images": [
+        {
+          "local_path": "images/gem/artefacts/gem-00008_the-golden-burial-mask-of-tutankhamun_1.jpg",
+          "source_url": "https://cdn.gem.eg/media/5424/golden-mask.jpeg",
+          "alt": {
+            "en": "Golden Burial Mask",
+            "ar": "قناع الدفن الذهبي"
+          }
+        },
+        {
+          "local_path": "images/gem/artefacts/gem-00008_the-golden-burial-mask-of-tutankhamun_2.jpg",
+          "source_url": "https://cdn.gem.eg/media/5432/golden-mask.jpeg",
+          "alt": {
+            "en": "Golden Burial Mask",
+            "ar": "قناع الدفن الذهبي"
+          }
+        }
+      ],
+      "is_collection_highlight": true,
+      "source_url": {
+        "en": "https://gem.eg/en/collection/artefacts/the-golden-burial-mask-of-tutankhamun",
+        "ar": "https://gem.eg/ar/collection/artefacts/the-golden-burial-mask-of-tutankhamun"
+      },
+      "governance": {
+        "source": "Grand Egyptian Museum official website (gem.eg)",
+        "publisher": "Grand Egyptian Museum",
+        "approval_status": "Draft",
+        "language_status": {
+          "en": "available",
+          "ar": "available"
+        },
+        "owner_reviewer": null,
+        "updated_at": "2026-11-27",
+        "rights": "© Grand Egyptian Museum. No open licence stated; for internal project use. Confirm reuse rights before public release."
+      }
+    },
+    {
+      "artefact_id": "gem-00017",
+      "slug": "royal-diadem",
+      "gem_number": 17,
+      "name": {
+        "en": "Royal Diadem",
+        "ar": "الإكليل الملكي"
+      },
+      "alternative_names": {
+        "en": [],
+        "ar": []
+      },
+      "gallery": {
+        "gallery_id": "gal-04",
+        "en": "Tutankhamun Galleries",
+        "ar": "قاعات عرض كنوز توت عنخ آمون"
+      },
+      "era": {
+        "era_id": "new-kingdom",
+        "en": "New Kingdom",
+        "ar": "الدولة الحديثة"
+      },
+      "dynasty": {
+        "number": 18,
+        "ar": "الثامنة عشرة"
+      },
+      "provenance": {
+        "region": {
+          "en": "Upper Egypt",
+          "ar": "مصر العليا"
+        },
+        "area": {
+          "en": "Luxor",
+          "ar": "الأقصر"
+        }
+      },
+      "material": {
+        "en": "Gold",
+        "ar": "ذهب"
+      },
+      "dimensions": {
+        "height_cm": 39.0,
+        "width_cm": 11.0,
+        "length_cm": 19.0
+      },
+      "description": {
+        "en": "Concealed under the golden funerary mask, this elaborate diadem encircled the king’s head. The fillet (headband) is of solid gold decorated with red carnelian roundels and blue glass squares. Upon its discovery, the removable vulture and uraeus snake (symbols of sovereignty over Upper and Lower Egypt) were placed on the king’s thighs. They have grooves on their backs that fit onto tongues sticking out from the front of the fillet. Two ribbons and two uraeus snakes hang from a bow at the back of the fillet and are hinged to fit over different sized wigs.",
+        "ar": "عثر على هذا الإكليل على رأس مومياء الملك توت عنخ آمون تحت القناع الذهبي، وهو مصنوع من الذهب، ومزين بأشكال دائرية من العقيق الأحمر وأخرى مربعة من الزجاج الأزرق، ويتدلى من الخلف شريطان وثعبانان. أما رأسي الصل الملكي وطائر العقاب، اللتان تزينان مقدمة الإكليل، وترمزان لسيطرة الملك على مصر العليا والسفلى، فقد عثر عليهما على فخذي مومياء الملك، وقد نزعتا أثناء عملية دفن الملك، ربما ليسهل تثبيت القناع الذهبي فوق الإكليل. تمت إزالة الكبد والرئتين والأمعاء والمعدة من توت عنخ آمون أثناء التحنيط وتخزينها داخل أربعة توابيت ذهبية مزخرفة (توابيت مصغرة)."
+      },
+      "images": [
+        {
+          "local_path": "images/gem/artefacts/gem-00017_royal-diadem_1.jpg",
+          "source_url": "https://cdn.gem.eg/media/4639/royal.jpeg",
+          "alt": {
+            "en": "Royal Diadem",
+            "ar": "الإكليل الملكي"
+          }
+        }
+      ],
+      "is_collection_highlight": false,
+      "source_url": {
+        "en": "https://gem.eg/en/collection/artefacts/royal-diadem",
+        "ar": "https://gem.eg/ar/collection/artefacts/royal-diadem"
+      },
+      "governance": {
+        "source": "Grand Egyptian Museum official website (gem.eg)",
+        "publisher": "Grand Egyptian Museum",
+        "approval_status": "Draft",
+        "language_status": {
+          "en": "available",
+          "ar": "available"
+        },
+        "owner_reviewer": null,
+        "updated_at": "2026-11-27",
+        "rights": "© Grand Egyptian Museum. No open licence stated; for internal project use. Confirm reuse rights before public release."
+      }
+    },
+    {
+      "artefact_id": "gem-00047",
+      "slug": "fancy-perfume-vase",
+      "gem_number": 47,
+      "name": {
+        "en": "Fancy Perfume Vase",
+        "ar": "إناء لحفظ الزيوت العطرية"
+      },
+      "alternative_names": {
+        "en": [],
+        "ar": []
+      },
+      "gallery": {
+        "gallery_id": "gal-04",
+        "en": "Tutankhamun Galleries",
+        "ar": "قاعات عرض كنوز توت عنخ آمون"
+      },
+      "era": {
+        "era_id": "new-kingdom",
+        "en": "New Kingdom",
+        "ar": "الدولة الحديثة"
+      },
+      "dynasty": {
+        "number": 18,
+        "ar": "الثامنة عشرة"
+      },
+      "provenance": {
+        "region": {
+          "en": "Upper Egypt",
+          "ar": "مصر العليا"
+        },
+        "area": {
+          "en": "Luxor",
+          "ar": "الأقصر"
+        }
+      },
+      "material": {
+        "en": "Travertine (Egyptian alabaster)",
+        "ar": "ترافرتين (ألباستر مصري)"
+      },
+      "dimensions": {
+        "height_cm": 69.5,
+        "length_cm": 38.0
+      },
+      "description": {
+        "en": "This exquisite perfume vase was found in the burial chamber. The long slender neck of the vase ends in a flat rim surmounted by a vulture. Two figures of the god Hapy who personified the Nile are knotting lotus and papyrus plants around the neck of the vase, symbolizing the unification of the Nile Valley and Delta. The lotus and papyrus emblems carry royal uraeus snakes wearing the crowns of Upper and Lower Egypt. The names and titles of the royal couple are inscribed on the vase. On the pedestal, the cartouche of Tutankhamun is protected by two falcons perching on the nwb sign for gold.",
+        "ar": "عثر على هذا الإناء الرائع في غرفة الدفن. ينتهي العنق الطويل للإناء بحافة مسطحة يعلوها طائر عقاب، ويحيط ببدن الإناء تمثالان للمعبود حابي (معبود النيل في مصر القديمة) يربطان اللوتس والبردي حول عنق الإناء، إشارة إلى توحيد مصر العليا والسفلى، وتحمل زهرة اللوتس والبردي الصل الملكي يعلوه تاج مصر العليا وتاج مصر السفلى. نقشت أسماء وألقاب الملك توت عنخ آمون وزوجته على بدن الإناء، أما قاعدة الإناء فقد صور عليها الخرطوش الملكي يحميه صقران يجلسان على علامة الذهب."
+      },
+      "images": [
+        {
+          "local_path": "images/gem/artefacts/gem-00047_fancy-perfume-vase_1.jpg",
+          "source_url": "https://cdn.gem.eg/media/4638/026a0210-5.jpeg",
+          "alt": {
+            "en": "Fancy Perfume Vase",
+            "ar": "إناء لحفظ الزيوت العطرية"
+          }
+        },
+        {
+          "local_path": "images/gem/artefacts/gem-00047_fancy-perfume-vase_2.jpg",
+          "source_url": "https://cdn.gem.eg/media/4671/026a0210-3.jpeg",
+          "alt": {
+            "en": "Fancy Perfume Vase",
+            "ar": "إناء لحفظ الزيوت العطرية"
+          }
+        }
+      ],
+      "is_collection_highlight": false,
+      "source_url": {
+        "en": "https://gem.eg/en/collection/artefacts/fancy-perfume-vase",
+        "ar": "https://gem.eg/ar/collection/artefacts/fancy-perfume-vase"
+      },
+      "governance": {
+        "source": "Grand Egyptian Museum official website (gem.eg)",
+        "publisher": "Grand Egyptian Museum",
+        "approval_status": "Draft",
+        "language_status": {
+          "en": "available",
+          "ar": "available"
+        },
+        "owner_reviewer": null,
+        "updated_at": "2026-11-27",
+        "rights": "© Grand Egyptian Museum. No open licence stated; for internal project use. Confirm reuse rights before public release."
+      }
+    },
+    {
+      "artefact_id": "gem-00804",
+      "slug": "model-of-funerary-boat-of-ukhhotep",
+      "gem_number": 804,
+      "name": {
+        "en": "Model of Funerary Boat of Ukhhotep",
+        "ar": "نموذج قارب لـ \"أٌوخ-حتب\""
+      },
+      "alternative_names": {
+        "en": [],
+        "ar": []
+      },
+      "gallery": {
+        "gallery_id": "gal-05",
+        "en": "Main Galleries",
+        "ar": "قاعات العرض الرئيسة"
+      },
+      "era": {
+        "era_id": "middle-kingdom",
+        "en": "Middle Kingdom",
+        "ar": "الدولة الوسطى"
+      },
+      "dynasty": {
+        "number": 12,
+        "ar": "الثانية عشر"
+      },
+      "provenance": {
+        "region": {
+          "en": "Upper Egypt",
+          "ar": "مصر العليا"
+        },
+        "area": {
+          "en": "Asyut",
+          "ar": "أسيوط"
+        }
+      },
+      "material": {
+        "en": "Painted Wood",
+        "ar": "خشب ملون"
+      },
+      "dimensions": {
+        "height_cm": 40.0,
+        "width_cm": 18.0,
+        "length_cm": 88.0
+      },
+      "description": {
+        "en": "A painted wooden model of a funerary boat discovered in Meir in 1885. The two rudderposts are hawk-headed. A model of a sarcophagus inscribed with the name of Ukhhotep lies under a four-post canopy. Nine figurines, wearing long white garments, sit before the canopy facing each other. The hull is made of one piece. The sarcophagus and all figurines are fastened with pegs, while the rudderposts rest in holes. The whole boat is covered with a layer of plaster and painted. The hull is painted green, the deck is painted white with red bars, while the tips of the bow and stern are in blue. A wedjat eye is painted on each side of the bow.",
+        "ar": "نموذج خشبي ملون لقارب جنائزي، اكتُشف في منطقة مير الأثرية في عام 1885. قائمي الدفة لهما رأس صقر، وعلى متن القارب مظلة يدعمها أربع أعمدة، وتحتها نموذج لتابوت نُقش عليه اسم \"أوخ - حتب\". يجلس أمام المظلة تسع تماثيل صغيرة ملتحفة بملابس بيضاء طويلة، وقد ثُبت التابوت وجميع التماثيل بالأوتاد، وطُلِيَ هيكل القارب باللون الأخضر، وسطحه باللون الأبيض الذي تزينه أشرطة حمراء، وصُورت عينا الـ \"وچات\" على جانبي مقدمة القارب."
+      },
+      "images": [
+        {
+          "local_path": "images/gem/artefacts/gem-00804_model-of-funerary-boat-of-ukhhotep_1.jpg",
+          "source_url": "https://cdn.gem.eg/media/4258/804.jpeg",
+          "alt": {
+            "en": "Model of Funerary Boat of Ukhhotep",
+            "ar": "نموذج قارب لـ \"أٌوخ-حتب\""
+          }
+        }
+      ],
+      "is_collection_highlight": true,
+      "source_url": {
+        "en": "https://gem.eg/en/collection/artefacts/model-of-funerary-boat-of-ukhhotep",
+        "ar": "https://gem.eg/ar/collection/artefacts/model-of-funerary-boat-of-ukhhotep"
+      },
+      "governance": {
+        "source": "Grand Egyptian Museum official website (gem.eg)",
+        "publisher": "Grand Egyptian Museum",
+        "approval_status": "Draft",
+        "language_status": {
+          "en": "available",
+          "ar": "available"
+        },
+        "owner_reviewer": null,
+        "updated_at": "2026-11-27",
+        "rights": "© Grand Egyptian Museum. No open licence stated; for internal project use. Confirm reuse rights before public release."
+      }
+    },
+    {
+      "artefact_id": "gem-02375",
+      "slug": "statuette-of-a-falcon",
+      "gem_number": 2375,
+      "name": {
+        "en": "Statuette of a Falcon",
+        "ar": "تمثال صقر"
+      },
+      "alternative_names": {
+        "en": [],
+        "ar": [
+          "Statuette of a Falcon"
+        ]
+      },
+      "gallery": {
+        "gallery_id": "gal-05",
+        "en": "Main Galleries",
+        "ar": "قاعات العرض الرئيسة"
+      },
+      "era": {
+        "era_id": "late-period",
+        "en": "Late Period",
+        "ar": "العصر المتأخر"
+      },
+      "dynasty": {
+        "number": 26,
+        "ar": "السادسة والعشرون"
+      },
+      "provenance": {
+        "region": {
+          "en": "Lower Egypt",
+          "ar": "مصر السفلى"
+        },
+        "area": {
+          "en": "Gharbiya",
+          "ar": "الغربية"
+        }
+      },
+      "material": {
+        "en": "Bronze",
+        "ar": "البرونز"
+      },
+      "dimensions": {
+        "height_cm": 22.4,
+        "width_cm": 6.8,
+        "length_cm": 16.9
+      },
+      "description": {
+        "en": "This gilt bronze votive statuette of a hawk was discovered in 1893 at Sais (Sa-al-Hagar) in the western Delta and is dated to Dynasty 26. The statuette was made using the lost-wax technique in which a wax model was enclosed in clay and allowed to dry. The wax was then melted before the molten metal was poured into the resulting clay mould. Gold was used here to highlight the falcon’s head, plumage and jewellery. The statuette shows the avian form of god Horus, who was associated with kingship, wearing a crown (now partly broken) and a broad gilded collar ending in a solar-heart amulet. This amulet was probably used by ancient Egyptian kings as an attribute of god Horus, therefore, indicating the divine status of the king. The solar disk above the heart identified the king’s heart with the sun and may have signalled his ability to maintain maat (justice) in the same way the sun illuminated the universe. Such votive statuettes were donated to the temple to honour its deities. The gilded dedicatory text on the base of the statuette names a certain Imhotep, son of Padineith. By naming the dedicant in the inscription, he could magically participate in the daily temple rituals that common people were not allowed to attend.",
+        "ar": "تمثال صقر من البرونز المُذهب اكتُشف عام 1893 في سايس (صان الحجر) في غرب الدلتا، يؤرخ هذا التمثال لعصر الأسرة السادسة والعشرين. وقد صنع باستخدام تقنية \"الشمع المفقود\" وفيها يُغلف نموذج شمعي للتمثال المراد صنعه بالصلصال ثم يترك الصلصال ليجف. بعدها يتم إذابة الشمع ويُصب المعدن في قالب الصلصال المجوف، وقد غطيت بعض أجزاء هذا التمثال بقشرة رقيقة من الذهب. يصور التمثال المعبود المصري القديم حورس الذي ارتبط بالملكية وهو يرتدي تاجاً (مكسور جزئيا حاليا)، وقلادة مُذهبة عريضة تنتهي بتميمة القلب التي استخدمها ملوك مصر القدماء كرمز للمعبود حورس. والتمثال من نوع التماثيل النذرية التي كان يتم هبتها للمعبد تكريماً لمعبوداته، ورغبة من واهب التمثال في المشاركة في الطقوس الدينية بداخل المعبد. يوضح النص الموجود على قاعدة التمثال اسم واهب التمثال ويُدعى \"إيمحوتب\" ابن \"با- دي- نيت\"."
+      },
+      "images": [
+        {
+          "local_path": "images/gem/artefacts/gem-02375_statuette-of-a-falcon_1.jpg",
+          "source_url": "https://cdn.gem.eg/media/4208/gem2375-1.jpeg",
+          "alt": {
+            "en": "Statuette of a Falcon",
+            "ar": "تمثال صقر"
+          }
+        },
+        {
+          "local_path": "images/gem/artefacts/gem-02375_statuette-of-a-falcon_2.jpg",
+          "source_url": "https://cdn.gem.eg/media/4513/gem2375-4.jpeg",
+          "alt": {
+            "en": "Statuette of a Falcon",
+            "ar": "Statuette of a Falcon"
+          }
+        }
+      ],
+      "is_collection_highlight": true,
+      "source_url": {
+        "en": "https://gem.eg/en/collection/artefacts/statuette-of-a-falcon",
+        "ar": "https://gem.eg/ar/collection/artefacts/statuette-of-a-falcon"
+      },
+      "governance": {
+        "source": "Grand Egyptian Museum official website (gem.eg)",
+        "publisher": "Grand Egyptian Museum",
+        "approval_status": "Draft",
+        "language_status": {
+          "en": "available",
+          "ar": "available"
+        },
+        "owner_reviewer": null,
+        "updated_at": "2026-11-27",
+        "rights": "© Grand Egyptian Museum. No open licence stated; for internal project use. Confirm reuse rights before public release."
+      }
+    },
+    {
+      "artefact_id": "gem-02555",
+      "slug": "necklace-with-ornaments-and-pendant",
+      "gem_number": 2555,
+      "name": {
+        "en": "Necklace with Ornaments and Pendant",
+        "ar": "قلادة ذهبية"
+      },
+      "alternative_names": {
+        "en": [],
+        "ar": []
+      },
+      "gallery": {
+        "gallery_id": "gal-05",
+        "en": "Main Galleries",
+        "ar": "قاعات العرض الرئيسة"
+      },
+      "era": {
+        "era_id": "graeco-roman",
+        "en": "Graeco-Roman",
+        "ar": "اليوناني - الروماني"
+      },
+      "dynasty": {
+        "number": null,
+        "ar": null
+      },
+      "provenance": {
+        "region": {
+          "en": "Upper Egypt",
+          "ar": "مصر العليا"
+        },
+        "area": {
+          "en": "Qena",
+          "ar": "قنا"
+        }
+      },
+      "material": {
+        "en": "Gold",
+        "ar": "ذهب"
+      },
+      "dimensions": {
+        "height_cm": 21.0,
+        "width_cm": 1.5,
+        "length_cm": 15.0,
+        "diameter_cm": 14.5
+      },
+      "description": {
+        "en": "A Ptolemaic golden necklace discovered at Dendera in 1914. The necklace is made of a solid gold wire with fourteen ornaments and closes at each end by a hook. The central pendant is a large gold plaque whose upper corners are rounded. The bottom of the plaque is folded back, giving it a little more rigidity. On the plaque, Horus the Child wears a double crown, holds an ankh sign (life) in his left hand and a sistrum (symbol of goddess Hathor) in his right hand. On each side of this plaque is strung a series of objects, six on one side, seven on the other. They include: two wadjet eyes, five figures of the god Bes and five spherical beads decorated with small circles.",
+        "ar": "قلادة ذهبية من العصر البطلمي، عثر عليها في دندرة في عام 1914. نُظِمَت القلادة من سلك ذهبي يتوسطه لويحة صغيرة من الذهب لها قمة نصف دائرية، وتحمل تصويراً للمعبود حورس الطفل، الذي يرتدي التاج المزدوج، ويمسك بيده اليسرى علامة عنخ (رمز الحياة)، وبيده اليمنى صلالة (رمز المعبودة حتحور). وعن جانبي اللويحة توجد مجموعة من الحليات الذهبية، منها حليتين على شكل عين الـ \"وچات\"، وخمس حليات على هيئة المعبود بس، وخمس حليات كروية مزينة بدوائر صغيرة."
+      },
+      "images": [
+        {
+          "local_path": "images/gem/artefacts/gem-02555_necklace-with-ornaments-and-pendant_1.jpg",
+          "source_url": "https://cdn.gem.eg/media/4368/2555-1.jpeg",
+          "alt": {
+            "en": "Necklace with Ornaments and Pendant",
+            "ar": "قلادة ذهبية"
+          }
+        }
+      ],
+      "is_collection_highlight": false,
+      "source_url": {
+        "en": "https://gem.eg/en/collection/artefacts/necklace-with-ornaments-and-pendant",
+        "ar": "https://gem.eg/ar/collection/artefacts/necklace-with-ornaments-and-pendant"
+      },
+      "governance": {
+        "source": "Grand Egyptian Museum official website (gem.eg)",
+        "publisher": "Grand Egyptian Museum",
+        "approval_status": "Draft",
+        "language_status": {
+          "en": "available",
+          "ar": "available"
+        },
+        "owner_reviewer": null,
+        "updated_at": "2026-11-27",
+        "rights": "© Grand Egyptian Museum. No open licence stated; for internal project use. Confirm reuse rights before public release."
+      }
+    },
+    {
+      "artefact_id": "gem-02564",
+      "slug": "a-gilt-hawk-figure-dendera-treasure-hoards",
+      "gem_number": 2564,
+      "name": {
+        "en": "A Gilt Hawk Figure (Dendera Treasure Hoards)",
+        "ar": "تمثال صغير لصقر (كنز دندرة)"
+      },
+      "alternative_names": {
+        "en": [],
+        "ar": []
+      },
+      "gallery": {
+        "gallery_id": "gal-05",
+        "en": "Main Galleries",
+        "ar": "قاعات العرض الرئيسة"
+      },
+      "era": {
+        "era_id": "graeco-roman",
+        "en": "Graeco-Roman",
+        "ar": "اليوناني - الروماني"
+      },
+      "dynasty": {
+        "number": null,
+        "ar": null
+      },
+      "provenance": {
+        "region": {
+          "en": "Upper Egypt",
+          "ar": "مصر العليا"
+        },
+        "area": {
+          "en": "Qena",
+          "ar": "قنا"
+        }
+      },
+      "material": {
+        "en": "Silver",
+        "ar": "فضة"
+      },
+      "dimensions": {
+        "height_cm": 19.0,
+        "width_cm": 8.5,
+        "length_cm": 15.0
+      },
+      "description": {
+        "en": "This small, gilt hawk with incised plumes was part of a votive ritual hoard discovered in 1918 near the sacred lake of the Dendera temple. The hoard was one of a number of successively discovered caches of spectacular silver, gold and bronze objects, now known as the Dendera Treasure Hoards.",
+        "ar": "كان هذا التمثال النذري الصغير جزءًا من خبيئة ضمت عدداً من القطع الأثرية الفضية والذهبية والبرونزية، التي تم الكشف عنها في عام 1918، بالقرب من البحيرة المقدسة لمعبد دندرة. وتعد واحدة من عدة اكتشافات عرفت باسم \"كنز دندرة\"."
+      },
+      "images": [
+        {
+          "local_path": "images/gem/artefacts/gem-02564_a-gilt-hawk-figure-dendera-treasure-hoards_1.jpg",
+          "source_url": "https://cdn.gem.eg/media/4760/gem2564.jpeg",
+          "alt": {
+            "en": "A Gilt Hawk Figure (Dendera Treasure Hoards)",
+            "ar": "تمثال صغير لصقر (كنز دندرة)"
+          }
+        }
+      ],
+      "is_collection_highlight": false,
+      "source_url": {
+        "en": "https://gem.eg/en/collection/artefacts/a-gilt-hawk-figure-dendera-treasure-hoards",
+        "ar": "https://gem.eg/ar/collection/artefacts/a-gilt-hawk-figure-dendera-treasure-hoards"
+      },
+      "governance": {
+        "source": "Grand Egyptian Museum official website (gem.eg)",
+        "publisher": "Grand Egyptian Museum",
+        "approval_status": "Draft",
+        "language_status": {
+          "en": "available",
+          "ar": "available"
+        },
+        "owner_reviewer": null,
+        "updated_at": "2026-11-27",
+        "rights": "© Grand Egyptian Museum. No open licence stated; for internal project use. Confirm reuse rights before public release."
+      }
+    },
+    {
+      "artefact_id": "gem-04573",
+      "slug": "golden-throne",
+      "gem_number": 4573,
+      "name": {
+        "en": "Golden Throne",
+        "ar": "كرسي العرش الذهبي"
+      },
+      "alternative_names": {
+        "en": [],
+        "ar": []
+      },
+      "gallery": {
+        "gallery_id": "gal-04",
+        "en": "Tutankhamun Galleries",
+        "ar": "قاعات عرض كنوز توت عنخ آمون"
+      },
+      "era": {
+        "era_id": "new-kingdom",
+        "en": "New Kingdom",
+        "ar": "الدولة الحديثة"
+      },
+      "dynasty": {
+        "number": 18,
+        "ar": "الثامنة عشرة"
+      },
+      "provenance": {
+        "region": {
+          "en": "Upper Egypt",
+          "ar": "مصر العليا"
+        },
+        "area": {
+          "en": "Luxor",
+          "ar": "الأقصر"
+        }
+      },
+      "material": {
+        "en": "Wood",
+        "ar": "خشب"
+      },
+      "dimensions": {
+        "height_cm": 103.5,
+        "width_cm": 59.0,
+        "length_cm": 73.0
+      },
+      "description": {
+        "en": "This beautifully decorated armchair was found wrapped in linen in the Antechamber. It is made of wood covered with sheets of gold that are both chased (pattern pressed into the metal) and inlaid with glass, faience and semi-precious stones. Side panels are formed from winged uraeus snakes holding the king’s cartouche. The scene on the front of backrest shows the king and queen under a floral canopy pierced by the rays of the Aten sun disk. Although adult-sized, this armchair must date from the beginning of Tutankhamun’s reign.",
+        "ar": "اسْتُخْدِمت الكراسي على نطاق واسع في مصر القديمة، وقد عُثِر على هذا الكرسي ملفوفًا بالكتان في الغرفة الأمامية للمقبرة، وهو مصنوع من خشب مغطى برقائق من الذهب \"بأسلوب الطَّرْق على المعدن\"، ومُطعَّم بالزجاج والفاينس والأحجار شبه الكريمة. شُكِّل ذراعا الكرسي على هيئة الصل الملكي حاملاً بين جناحيه خرطوش الملك. أما مسند الظهر فُصوٍر عليه الملك والملكة تحت مظلة من الأزهار، تخترقها أشعة قرص الشمس (آتون). وعلى الرغم من ظهور الملك والملكة في مرحلة الشباب، إلا أن الكرسي يعود إلى بداية فترة حكم الملك (توت عنخ أمون)."
+      },
+      "images": [
+        {
+          "local_path": "images/gem/artefacts/gem-04573_golden-throne_1.jpg",
+          "source_url": "https://cdn.gem.eg/media/4641/gem4573-golden-throne.jpeg",
+          "alt": {
+            "en": "Golden Throne",
+            "ar": "كرسي العرش الذهبي"
+          }
+        },
+        {
+          "local_path": "images/gem/artefacts/gem-04573_golden-throne_2.jpg",
+          "source_url": "https://cdn.gem.eg/media/4658/1-golden-throne.jpeg",
+          "alt": {
+            "en": "Golden Throne",
+            "ar": "كرسي العرش الذهبي"
+          }
+        },
+        {
+          "local_path": "images/gem/artefacts/gem-04573_golden-throne_3.jpg",
+          "source_url": "https://cdn.gem.eg/media/4666/5-golden-throne.jpeg",
+          "alt": {
+            "en": "Golden Throne",
+            "ar": "كرسي العرش الذهبي"
+          }
+        },
+        {
+          "local_path": "images/gem/artefacts/gem-04573_golden-throne_4.jpg",
+          "source_url": "https://cdn.gem.eg/media/4679/11.jpeg",
+          "alt": {
+            "en": "Golden Throne",
+            "ar": "كرسي العرش الذهبي"
+          }
+        },
+        {
+          "local_path": "images/gem/artefacts/gem-04573_golden-throne_5.jpg",
+          "source_url": "https://cdn.gem.eg/media/4680/13.jpeg",
+          "alt": {
+            "en": "Golden Throne",
+            "ar": "كرسي العرش الذهبي"
+          }
+        }
+      ],
+      "is_collection_highlight": true,
+      "source_url": {
+        "en": "https://gem.eg/en/collection/artefacts/golden-throne",
+        "ar": "https://gem.eg/ar/collection/artefacts/golden-throne"
+      },
+      "governance": {
+        "source": "Grand Egyptian Museum official website (gem.eg)",
+        "publisher": "Grand Egyptian Museum",
+        "approval_status": "Draft",
+        "language_status": {
+          "en": "available",
+          "ar": "available"
+        },
+        "owner_reviewer": null,
+        "updated_at": "2026-11-27",
+        "rights": "© Grand Egyptian Museum. No open licence stated; for internal project use. Confirm reuse rights before public release."
+      }
+    },
+    {
+      "artefact_id": "gem-04701",
+      "slug": "pyramidion-of-an-obelisk-of-queen-hatshepsut",
+      "gem_number": 4701,
+      "name": {
+        "en": "Pyramidion of an Obelisk of Queen Hatshepsut",
+        "ar": "قمة مسلة للملكة حتشبسوت"
+      },
+      "alternative_names": {
+        "en": [],
+        "ar": [
+          "هُريم مسلة للملكة حتشبسوت"
+        ]
+      },
+      "gallery": {
+        "gallery_id": "gal-03",
+        "en": "Grand Stairs",
+        "ar": "الدَّرج العظيم"
+      },
+      "era": {
+        "era_id": "new-kingdom",
+        "en": "New Kingdom",
+        "ar": "الدولة الحديثة"
+      },
+      "dynasty": {
+        "number": 18,
+        "ar": "الثامنة عشرة"
+      },
+      "provenance": {
+        "region": {
+          "en": "Upper Egypt",
+          "ar": "مصر العليا"
+        },
+        "area": {
+          "en": "Luxor",
+          "ar": "الأقصر"
+        }
+      },
+      "material": {
+        "en": "Red Granite",
+        "ar": "جرانيت وردي"
+      },
+      "dimensions": {
+        "height_cm": 340.0,
+        "width_cm": 178.0,
+        "length_cm": 178.0
+      },
+      "description": {
+        "en": "This red granite pyramidion originally belonged to an obelisk erected by Queen Hatshepsut at the Temple of Amun-Re at Karnak. It was discovered in 1861 in the area behind King Thutmose III’s Hall of Festivals. It has been detached below its base and it includes a few centimeters of the shaft of the obelisk. The original representations showed the queen kneeling with her back to Amun-Re who blesses the crown on her head. Later, these were altered, probably by King Thutmose III, who replaced the figure of the queen with two altars and changed the gesture of the god who now holds the was scepter (prosperity) and the ankh sign (life). The first two columns of texts, which contained the queen's name, were also erased.",
+        "ar": "هُريم من الجرانيت، كان في الأصل جزءاً من مسلة أقامتها الملكة حتشبسوت في معبد آمون-رع بالكرنك، وقد تم اكتشافه عام 1861 في المنطقة الواقعة خلف \"صالة الاحتفالات\" التي بناها الملك تحتمس الثالث بالمعبد. ويلاحظ أن المناظر الأصلية للملكة حتشبسوت على الهريم، والتي كانت تصورها راكعة أمام آمون-رع الذي يمد كلتا يديه ليبارك التاج فوق رأسها، قد استبدلت بأخرى (على الأرجح بواسطة الملك تحتمس الثالث) تصور مذبحين مرتفعين، وشمل التعديل وضعية يد المعبود آمون-رع، ليمسك بكلتا يديه صولجان الواس (الرخاء) وعلامة عنخ (الحياة)، كما تم إزالة اسم الملكة حتشبسوت من النقش المصاحب للمنظر."
+      },
+      "images": [
+        {
+          "local_path": "images/gem/artefacts/gem-04701_pyramidion-of-an-obelisk-of-queen-hatshepsut_1.jpg",
+          "source_url": "https://cdn.gem.eg/media/4723/4701.jpeg",
+          "alt": {
+            "en": "Pyramidion of an Obelisk of Queen Hatshepsut",
+            "ar": "هُريم مسلة للملكة حتشبسوت"
+          }
+        }
+      ],
+      "is_collection_highlight": true,
+      "source_url": {
+        "en": "https://gem.eg/en/collection/artefacts/pyramidion-of-an-obelisk-of-queen-hatshepsut",
+        "ar": "https://gem.eg/ar/collection/artefacts/pyramidion-of-an-obelisk-of-queen-hatshepsut"
+      },
+      "governance": {
+        "source": "Grand Egyptian Museum official website (gem.eg)",
+        "publisher": "Grand Egyptian Museum",
+        "approval_status": "Draft",
+        "language_status": {
+          "en": "available",
+          "ar": "available"
+        },
+        "owner_reviewer": null,
+        "updated_at": "2026-11-27",
+        "rights": "© Grand Egyptian Museum. No open licence stated; for internal project use. Confirm reuse rights before public release."
+      }
+    },
+    {
+      "artefact_id": "gem-09276",
+      "slug": "mirror-of-mesehti",
+      "gem_number": 9276,
+      "name": {
+        "en": "Mirror of Mesehti",
+        "ar": "مرآة برونزية لمِسحتي"
+      },
+      "alternative_names": {
+        "en": [],
+        "ar": []
+      },
+      "gallery": {
+        "gallery_id": "gal-05",
+        "en": "Main Galleries",
+        "ar": "قاعات العرض الرئيسة"
+      },
+      "era": {
+        "era_id": "middle-kingdom",
+        "en": "Middle Kingdom",
+        "ar": "الدولة الوسطى"
+      },
+      "dynasty": {
+        "number": 11,
+        "ar": "الحادية عشر"
+      },
+      "provenance": {
+        "region": {
+          "en": "Upper Egypt",
+          "ar": "مصر العليا"
+        },
+        "area": {
+          "en": "Asyut",
+          "ar": "أسيوط"
+        }
+      },
+      "material": {
+        "en": "Wood - Bronze",
+        "ar": "خشب - البرونز"
+      },
+      "dimensions": {
+        "height_cm": 2.0,
+        "width_cm": 15.5,
+        "length_cm": 27.0
+      },
+      "description": {
+        "en": "A bronze mirror from the collection of Mesehti, a provincial governor of Asyut in Dynasty 11. It consists of two parts - a bronze disc that would have been polished to create a reflective surface and a wooden handle with a wedjat eye on either side. Mirrors were found in burials of both men and women usually in close association with burial goods like combs, cosmetics like kohl and ointment containers.",
+        "ar": "عثر على هذه المرأة البرونزية ضمن مجموعة النبيل مسحتي؛ حاكم إقليم أسيوط في الأسرة الحادية عشرة. وهي مصنوعة من البرونز، ومزودة بمقبض خشبي صُور على جانبيه عينا الـ \"ودچات\". استخدمت المرايا ضمن لوازم التجميل والزينة في مصر القديمة، وكان امتلاكها مؤشرا على الترف وسعة الحال، كما دفنت ضمن الأثاث الجنائزي للرجال والنساء على حد سواء."
+      },
+      "images": [
+        {
+          "local_path": "images/gem/artefacts/gem-09276_mirror-of-mesehti_1.jpg",
+          "source_url": "https://cdn.gem.eg/media/4140/gem9276-1.jpeg",
+          "alt": {
+            "en": "Mirror of Mesehti",
+            "ar": "مرآة برونزية لمِسحتي"
+          }
+        }
+      ],
+      "is_collection_highlight": false,
+      "source_url": {
+        "en": "https://gem.eg/en/collection/artefacts/mirror-of-mesehti",
+        "ar": "https://gem.eg/ar/collection/artefacts/mirror-of-mesehti"
+      },
+      "governance": {
+        "source": "Grand Egyptian Museum official website (gem.eg)",
+        "publisher": "Grand Egyptian Museum",
+        "approval_status": "Draft",
+        "language_status": {
+          "en": "available",
+          "ar": "available"
+        },
+        "owner_reviewer": null,
+        "updated_at": "2026-11-27",
+        "rights": "© Grand Egyptian Museum. No open licence stated; for internal project use. Confirm reuse rights before public release."
+      }
+    },
+    {
+      "artefact_id": "gem-21331",
+      "slug": "obelisk-of-king-ramesses-ii",
+      "gem_number": 21331,
+      "name": {
+        "en": "Obelisk of King Ramesses II",
+        "ar": "مسلة الملك رمسيس الثاني"
+      },
+      "alternative_names": {
+        "en": [],
+        "ar": []
+      },
+      "gallery": {
+        "gallery_id": "gal-01",
+        "en": "Hanging Obelisk",
+        "ar": "المسلة المُعلقة"
+      },
+      "era": {
+        "era_id": "new-kingdom",
+        "en": "New Kingdom",
+        "ar": "الدولة الحديثة"
+      },
+      "dynasty": {
+        "number": 19,
+        "ar": "التاسعة عشرة"
+      },
+      "provenance": {
+        "region": {
+          "en": "Lower Egypt",
+          "ar": "مصر السفلى"
+        },
+        "area": {
+          "en": "Sharqiya",
+          "ar": "الشرقية"
+        }
+      },
+      "material": {
+        "en": "Granite",
+        "ar": "الجرانيت"
+      },
+      "dimensions": {
+        "height_cm": 1550.0,
+        "width_cm": 174.0,
+        "length_cm": 184.0
+      },
+      "description": {
+        "en": "Ramesses II raised over ten obelisks at Tanis (San el-Hagar) in the Eastern Delta. With a total height of 16 meters, this granite obelisk is the highest that ever stood at Tanis. On the four sides of the obelisk are inscriptions giving the Horus name, throne name and the birth name of the king. The 87-ton obelisk is now lifted on a platform supported by four massive pillars on a huge concrete base to allow visitors of the Grand Egyptian Museum to view the cartouches of Ramesses II carved on its bottom. Placed in a square of 30,000 m2, the Hanging Obelisk is the first artefact welcoming visitors at the Grand Egyptian Museum.",
+        "ar": "شيد الملك رمسيس الثاني أكثر من عشر مسلات بمنطقة تانيس (صان الحجر) في شرق الدلتا. وتعتبر هذه المسلة التي يبلغ ارتفاعها 16 متراً هي أطول المسلات التي أقيمت في تانيس. نقشت على جوانب المسلة الأربعة اسم حورس واسم التتويج واسم الميلاد للملك رمسيس الثاني. وبفضل براعة التصميم، فقد أمكن رفع هذه المسلة التي يبلغ وزنها 87 طن على منصة مدعومة بأربعة أعمدة ضخمة، تقف على قاعدة خرسانية، لتكون بذلك أول مسلة معلقة في العالم، وليتمكن زوار المتحف المصري الكبير من رؤية خراطيش رمسيس الثاني المنحوتة في أسفل المسلة. وتقف المسلة شامخة في ساحة تبلغ مساحتها ثلاثون ألف متراً مربعاً أمام المدخل الرئيسي للمتحف المصري الكبير لتكون أول من يرحب بالزوار."
+      },
+      "images": [
+        {
+          "local_path": "images/gem/artefacts/gem-21331_obelisk-of-king-ramesses-ii_1.jpg",
+          "source_url": "https://cdn.gem.eg/media/5014/obelisk.jpeg",
+          "alt": {
+            "en": "Obelisk of King Ramesses II",
+            "ar": "مسلة الملك رمسيس الثاني"
+          }
+        }
+      ],
+      "is_collection_highlight": true,
+      "source_url": {
+        "en": "https://gem.eg/en/collection/artefacts/obelisk-of-king-ramesses-ii",
+        "ar": "https://gem.eg/ar/collection/artefacts/obelisk-of-king-ramesses-ii"
+      },
+      "governance": {
+        "source": "Grand Egyptian Museum official website (gem.eg)",
+        "publisher": "Grand Egyptian Museum",
+        "approval_status": "Draft",
+        "language_status": {
+          "en": "available",
+          "ar": "available"
+        },
+        "owner_reviewer": null,
+        "updated_at": "2026-11-27",
+        "rights": "© Grand Egyptian Museum. No open licence stated; for internal project use. Confirm reuse rights before public release."
+      }
+    },
+    {
+      "artefact_id": "gem-21359",
+      "slug": "hathor-capital",
+      "gem_number": 21359,
+      "name": {
+        "en": "Hathor Capital",
+        "ar": "تاج عمود حتحوري"
+      },
+      "alternative_names": {
+        "en": [],
+        "ar": []
+      },
+      "gallery": {
+        "gallery_id": "gal-03",
+        "en": "Grand Stairs",
+        "ar": "الدَّرج العظيم"
+      },
+      "era": {
+        "era_id": "ptolemaic",
+        "en": "Ptolemaic",
+        "ar": "البطلمي"
+      },
+      "dynasty": {
+        "number": null,
+        "ar": null
+      },
+      "provenance": {
+        "region": {
+          "en": "Lower Egypt",
+          "ar": "مصر السفلى"
+        },
+        "area": {
+          "en": null,
+          "ar": null
+        }
+      },
+      "material": {
+        "en": "Red Granite",
+        "ar": "جرانيت وردي"
+      },
+      "dimensions": {
+        "height_cm": 260.0,
+        "width_cm": 100.0,
+        "length_cm": 90.0
+      },
+      "description": {
+        "en": "This red granite capital of a column was discovered in 1892-1893 during excavations at Mendes (Tell el-Ruba) in Eastern Delta. The head of goddess Hathor is topped by a naos (shrine) with a snake crowned with a sun disk projecting from within. The complete form of the column would have represented a gigantic sistrum (rattle), a musical instrument used as an emblem of goddess Hathor. It probably belonged to a hall of columns that formed part of a building connected with the cemetery of sacred rams at Mendes.",
+        "ar": "تاج أسطون من الجرانيت الأحمر على هيئة رأس المعبودة حتحور تم اكتشافه في عام 1892-1893 أثناء أعمال التنقيب في منطقة منديس الأثرية (تل الربع) بشرق الدلتا. يعلو رأس المعبودة حتحور مقصورة يتقدمها ثعبان متوج بقرص الشمس. والشكل الكامل للأسطون كان يمثل صلالة عملاقة، وهي آلة موسيقية استخدمت كرمز للمعبودة حتحور في مصر القديمة. وربما كان هذا الأسطون جزءا من صالة أساطين في إحدى المباني الأثرية ذات الصلة بجبانة الكباش المقدسة بمنطقة منديس الأثرية."
+      },
+      "images": [
+        {
+          "local_path": "images/gem/artefacts/gem-21359_hathor-capital_1.jpg",
+          "source_url": "https://cdn.gem.eg/media/4724/21359.jpeg",
+          "alt": {
+            "en": "Hathor Capital",
+            "ar": "تاج عمود حتحوري"
+          }
+        }
+      ],
+      "is_collection_highlight": false,
+      "source_url": {
+        "en": "https://gem.eg/en/collection/artefacts/hathor-capital",
+        "ar": "https://gem.eg/ar/collection/artefacts/hathor-capital"
+      },
+      "governance": {
+        "source": "Grand Egyptian Museum official website (gem.eg)",
+        "publisher": "Grand Egyptian Museum",
+        "approval_status": "Draft",
+        "language_status": {
+          "en": "available",
+          "ar": "available"
+        },
+        "owner_reviewer": null,
+        "updated_at": "2026-11-27",
+        "rights": "© Grand Egyptian Museum. No open licence stated; for internal project use. Confirm reuse rights before public release."
+      }
+    },
+    {
+      "artefact_id": "gem-22711",
+      "slug": "column-of-king-merenptah",
+      "gem_number": 22711,
+      "name": {
+        "en": "Column of King Merenptah",
+        "ar": "عمود الملك مرنبتاح"
+      },
+      "alternative_names": {
+        "en": [],
+        "ar": []
+      },
+      "gallery": {
+        "gallery_id": "gal-02",
+        "en": "Grand Hall",
+        "ar": "البهو العظيم"
+      },
+      "era": {
+        "era_id": "new-kingdom",
+        "en": "New Kingdom",
+        "ar": "الدولة الحديثة"
+      },
+      "dynasty": {
+        "number": 19,
+        "ar": "التاسعة عشرة"
+      },
+      "provenance": {
+        "region": {
+          "en": "Lower Egypt",
+          "ar": "مصر السفلى"
+        },
+        "area": {
+          "en": "Tell Hisn",
+          "ar": "تل الحصن"
+        }
+      },
+      "material": {
+        "en": "Granite",
+        "ar": "الجرانيت"
+      },
+      "dimensions": {
+        "height_cm": 600.0,
+        "diameter_cm": 105.0
+      },
+      "description": {
+        "en": "Parts of this column were found during excavations at Heliopolis (Tell Hisn). It is formed of a high limestone stand, a sandstone base and a red granite shaft and abacus. Inscriptions on the column commemorate King Merenptah’s victory in a war he waged in his fifth regnal year against transgressors on Egyptian borders. Scenes on the column show the king receiving a mace from goddess Anath and the sword of victory from the deities Amun, Re-Horakhty, Seth, Montu and Sekhmet. Slightly above the column base are bearded captives bound with ropes accompanied by a concise record of the battle and the received spoils of war. The discovery of this column points to the presence of a temple dedicated by Merenptah to the principal deities of Heliopolis.",
+        "ar": "عثر على أجزاء هذا الأسطون أثناء أعمال الحفائر بمنطقة هليوبوليس (تل الحصن)، ويتكون من دعامة مرتفعة من الحجر الجيري، وقاعدة من الحجر الرملي، أما ساق الأسطون فهي من الجرانيت الأحمر. تخلد النصوص المحفورة على الأسطون ذكرى انتصار الملك مرنبتاح في الحرب التي شنها في العام الخامس من حكمه ضد المعتدين على حدود مصر. وتُصوره المناظر وهو يستلم مقمعة الحرب من المعبودة عنات، وسيف النصر من الآلهة آمون، رع حور آختي، ست، مونتو، وسخمت. يوجد أعلى مستوى القاعدة بقليل منظر لأسرى ملتحون مربوطون بالحبال وسجل موجز لأحداث المعركة وقائمة بالغنائم. ويشير اكتشاف هذا الأسطون إلى وجود معبد بناه الملك مرنبتاح للآلهة الرئيسية في مدينة هليوبوليس القديمة."
+      },
+      "images": [
+        {
+          "local_path": "images/gem/artefacts/gem-22711_column-of-king-merenptah_1.jpg",
+          "source_url": "https://cdn.gem.eg/media/5026/column-of-king-merenptah.jpeg",
+          "alt": {
+            "en": "Column of King Merenptah",
+            "ar": "عمود الملك مرنبتاح"
+          }
+        }
+      ],
+      "is_collection_highlight": false,
+      "source_url": {
+        "en": "https://gem.eg/en/collection/artefacts/column-of-king-merenptah",
+        "ar": "https://gem.eg/ar/collection/artefacts/column-of-king-merenptah"
+      },
+      "governance": {
+        "source": "Grand Egyptian Museum official website (gem.eg)",
+        "publisher": "Grand Egyptian Museum",
+        "approval_status": "Draft",
+        "language_status": {
+          "en": "available",
+          "ar": "available"
+        },
+        "owner_reviewer": null,
+        "updated_at": "2026-11-27",
+        "rights": "© Grand Egyptian Museum. No open licence stated; for internal project use. Confirm reuse rights before public release."
+      }
+    },
+    {
+      "artefact_id": "gem-39209",
+      "slug": "mummy-mask-of-mesehti",
+      "gem_number": 39209,
+      "name": {
+        "en": "Mummy Mask of Mesehti",
+        "ar": "قناع مومياء لمسحتي"
+      },
+      "alternative_names": {
+        "en": [
+          "Mummy Mask of Mesehti1"
+        ],
+        "ar": []
+      },
+      "gallery": {
+        "gallery_id": "gal-05",
+        "en": "Main Galleries",
+        "ar": "قاعات العرض الرئيسة"
+      },
+      "era": {
+        "era_id": "middle-kingdom",
+        "en": "Middle Kingdom",
+        "ar": "الدولة الوسطى"
+      },
+      "dynasty": {
+        "number": 11,
+        "ar": "الحادية عشر"
+      },
+      "provenance": {
+        "region": {
+          "en": "Upper Egypt",
+          "ar": "مصر العليا"
+        },
+        "area": {
+          "en": "Asyut",
+          "ar": "أسيوط"
+        }
+      },
+      "material": {
+        "en": "Cartonnage",
+        "ar": "كارتوناج"
+      },
+      "dimensions": {
+        "height_cm": 31.2,
+        "width_cm": 42.0,
+        "length_cm": 84.0
+      },
+      "description": {
+        "en": "Funerary masks were used in ancient Egypt to protect the head of the deceased and to ensure that their features were perfectly portrayed. This cartonnage mummy mask belongs to Mesehti who served as a provincial governor of Asyut during the later stages of Dynasty 11. His tomb was discovered in 1893 at Asyut in Upper Egypt. This coloured cartonnage mask shows him with an oval face, large outlined eyes, a moustache and a thick painted black beard. He wears a hair wig with a lotus fillet (headband) tied around the crown of the head and a multi-coloured broad collar adorns his chest.",
+        "ar": "استخدمت الأقنعة الجنائزية في مصر القديمة لتصوير ملامح وجوه أصحابها وحمايةً لرأس المومياء. صاحب هذا القناع المصنوع من الكارتوناج هو النبيل \"مِسحتي\" الذي شغل منصب حاكم الإقليم في أسيوط في أواخر عصر الأسرة الحادية عشرة. وقد عثر على مقبرته عام 1893 في أسيوط بصعيد مصر. يُصوِّر هذا القناع الملون \"مسحتي\" بوجه بيضاوي وعينين كبيرتين، وشارب ولحية سوداء. يرتدي مسحتي باروكة شعر وعصابة رأس على شكل زهرة اللوتس، ويزين صدره قلادة عريضة متعددة الألوان. احتوت مقبرة مسحتي على عدد من النماذج الخشبية، فضلاً عن تابوتيه المصنوعين من الخشب اللذين سجل عليهما نصوص التوابيت."
+      },
+      "images": [
+        {
+          "local_path": "images/gem/artefacts/gem-39209_mummy-mask-of-mesehti_1.jpg",
+          "source_url": "https://cdn.gem.eg/media/4073/gem39209-1.jpeg",
+          "alt": {
+            "en": "Mummy Mask of Mesehti",
+            "ar": "قناع مومياء لمسحتي"
+          }
+        },
+        {
+          "local_path": "images/gem/artefacts/gem-39209_mummy-mask-of-mesehti_2.jpg",
+          "source_url": "https://cdn.gem.eg/media/5619/untitled-2.jpeg",
+          "alt": {
+            "en": "Mummy Mask of Mesehti1",
+            "ar": null
+          }
+        },
+        {
+          "local_path": "images/gem/artefacts/gem-39209_mummy-mask-of-mesehti_3.jpg",
+          "source_url": "https://cdn.gem.eg/media/5641/untitled-3.jpeg",
+          "alt": {
+            "en": "Mummy Mask of Mesehti",
+            "ar": null
+          }
+        }
+      ],
+      "is_collection_highlight": true,
+      "source_url": {
+        "en": "https://gem.eg/en/collection/artefacts/mummy-mask-of-mesehti",
+        "ar": "https://gem.eg/ar/collection/artefacts/mummy-mask-of-mesehti"
+      },
+      "governance": {
+        "source": "Grand Egyptian Museum official website (gem.eg)",
+        "publisher": "Grand Egyptian Museum",
+        "approval_status": "Draft",
+        "language_status": {
+          "en": "available",
+          "ar": "available"
+        },
+        "owner_reviewer": null,
+        "updated_at": "2026-11-27",
+        "rights": "© Grand Egyptian Museum. No open licence stated; for internal project use. Confirm reuse rights before public release."
+      }
+    },
+    {
+      "artefact_id": "gem-45251",
+      "slug": "seated-statue-of-goddess-sekhmet",
+      "gem_number": 45251,
+      "name": {
+        "en": "Seated Statue of Goddess Sekhmet",
+        "ar": "تمثال للمعبودة سخمت علي هيئة اللبؤة"
+      },
+      "alternative_names": {
+        "en": [],
+        "ar": []
+      },
+      "gallery": {
+        "gallery_id": "gal-03",
+        "en": "Grand Stairs",
+        "ar": "الدَّرج العظيم"
+      },
+      "era": {
+        "era_id": "new-kingdom",
+        "en": "New Kingdom",
+        "ar": "الدولة الحديثة"
+      },
+      "dynasty": {
+        "number": 18,
+        "ar": "الثامنة عشرة"
+      },
+      "provenance": {
+        "region": {
+          "en": "Upper Egypt",
+          "ar": "مصر العليا"
+        },
+        "area": {
+          "en": "Luxor",
+          "ar": "الأقصر"
+        }
+      },
+      "material": {
+        "en": "Granite",
+        "ar": "الجرانيت"
+      },
+      "dimensions": {
+        "height_cm": 172.0,
+        "width_cm": 51.0,
+        "length_cm": 85.0
+      },
+      "description": {
+        "en": "Sekhmet, whose name means ‘she who is powerful’, was associated with fire and destruction, and also with protection of the king. King Amenhotep III placed sitting and standing statues of the goddess in his mortuary cult temple on the West Bank at Thebes. About 300 years later, some of the statues were transported across the River Nile to a temple of the goddess Mut at Karnak.",
+        "ar": "ارتبطت المعبودة سخمت – والتي يعني اسمها القوية – بمفهوم النار والدمار، ولكنها كانت أيضا المعبودة المسؤولة عن حماية الملك في مصر القديمة. ولقد أقام الملك أمنحتب الثالث تماثيل للمعبودة سخمت في معبده الجنائزي، علي الضفة الغربية لنهر النيل بطيبة؛ وبعد مرور ما يقرب من 300 عام، نقل عدد من هذه التماثيل من معبد الملك أمنحتب الثالث إلي الضفة الشرقية لنهر النيل، حيث وضعت في معبد المعبودة موت بالكرنك."
+      },
+      "images": [
+        {
+          "local_path": "images/gem/artefacts/gem-45251_seated-statue-of-goddess-sekhmet_1.jpg",
+          "source_url": "https://cdn.gem.eg/media/4725/45251.jpeg",
+          "alt": {
+            "en": "Seated Statue of Goddess Sekhmet",
+            "ar": "تمثال للمعبودة سخمت علي هيئة اللبؤة"
+          }
+        }
+      ],
+      "is_collection_highlight": false,
+      "source_url": {
+        "en": "https://gem.eg/en/collection/artefacts/seated-statue-of-goddess-sekhmet",
+        "ar": "https://gem.eg/ar/collection/artefacts/seated-statue-of-goddess-sekhmet"
+      },
+      "governance": {
+        "source": "Grand Egyptian Museum official website (gem.eg)",
+        "publisher": "Grand Egyptian Museum",
+        "approval_status": "Draft",
+        "language_status": {
+          "en": "available",
+          "ar": "available"
+        },
+        "owner_reviewer": null,
+        "updated_at": "2026-11-27",
+        "rights": "© Grand Egyptian Museum. No open licence stated; for internal project use. Confirm reuse rights before public release."
+      }
+    },
+    {
+      "artefact_id": "gem-45815",
+      "slug": "statue-of-god-ptah-king-ramesses-ii-and-sekhmet",
+      "gem_number": 45815,
+      "name": {
+        "en": "Statue of God Ptah, King Ramesses II & Goddess Sekhmet",
+        "ar": "تمثال المعبود بتاح والملك رمسيس الثاني مع المعبودة سخمت"
+      },
+      "alternative_names": {
+        "en": [
+          "Statue of God Ptah, King Ramesses II and Goddess Sekhmet"
+        ],
+        "ar": []
+      },
+      "gallery": {
+        "gallery_id": "gal-03",
+        "en": "Grand Stairs",
+        "ar": "الدَّرج العظيم"
+      },
+      "era": {
+        "era_id": "new-kingdom",
+        "en": "New Kingdom",
+        "ar": "الدولة الحديثة"
+      },
+      "dynasty": {
+        "number": 19,
+        "ar": "التاسعة عشرة"
+      },
+      "provenance": {
+        "region": {
+          "en": "Upper Egypt",
+          "ar": "مصر العليا"
+        },
+        "area": {
+          "en": null,
+          "ar": null
+        }
+      },
+      "material": {
+        "en": "Granite",
+        "ar": "الجرانيت"
+      },
+      "dimensions": {
+        "height_cm": 350.0,
+        "width_cm": 265.0,
+        "length_cm": 275.0
+      },
+      "description": {
+        "en": "Discovered in 1904 near the courtyard of the Temple of Heryshef at Herakleopolis Magna (Ihnasya el-Medina), this red granite colossal represents King Ramesses II standing between god Ptah and goddess Sekhmet. Ptah, a god of craftsmen, whose cult was centred at Memphis, is shown mummy-shaped wearing a skull cap, a royal beard and holding a staff. His consort, the warrior goddess Sekhmet, is depicted with a lioness head topped with a sun disk and a protective uraeus snake. The central figure of King Ramesses II is muscular with broad shoulders and powerful upper arms. With its carefully modelled anatomical details, such as the protruding collarbones, rounded pectoral muscles, the remarkable kneecaps and the salient tibia bone, the King’s figure can hardly skip the attention of the viewer. Ramesses II wears a blue crown, also known as the khepresh crown, a pleated royal kilt (shendyt) ornamented with a leopard pendant and seven cobras, each crowned with a sun disk. On his right shoulder, he holds a crook, symbol of his kingship. His left arm extends along his body, touching the right hand of the goddess. It appears from the inscriptions carved on the statue base and the back pillar that the figure of goddess Sekhmet replaced an earlier figure of god Harsaphes. Nine vertical columns of text, incised on the back pillar, name King Ramesses II as the ‘beloved of’ the deities: Ptah, Horus, Heryshef, Bastet, Atum and Amun-Re.",
+        "ar": "اكتشف هذا التمثال في عام 1904 بالقرب من فناء معبد الإله \"حرشف\" في هيراكليوبوليس ماجنا (اهناسيا المدينة). ويصور الملك رمسيس الثاني واقفاً بين المعبود بتاح والمعبودة سخمت. ويعد \"بتاح\"- الذي تمركزت عبادته في مدينة منف (ميت رهينة) - هو حامي أصحاب الحرف في مصر القديمة، ويصوره هذا التمثال في هيئته التقليدية كمومياء، يرتدي غطاء الرأس، واللحية الملكية، ويحمل بيديه صولجاناً. أما \"سخمت\"- إلهة الحرب- فتظهر هنا برأس لبؤة يعلوها قرص الشمس وحية الكوبرا.\n\nيعكس تصوير الملك رمسيس الثاني في هذا التمثال قوة عضلية لا تخطئها العين، بمنكبيه العريضين، وعضلات ذراعيه، وصدره البارز، وبطنه الممشوق، فضلاً عن التفاصيل التشريحية الرائعة كعظام الترقوة البارزة، وعظمة الركبة، وقصبة الساق. ويرتدي الملك التاج الأزرق (أو تاج الـ خبرش)، ونقبة ملكية مزينة بحلية على شكل فهد وسبعة أفاعي كوبرا يتوج كل منها بقرص الشمس، كما يحمل على كتفه الأيمن عصا \"الحكا\" المعقوفة وهي إحدى شارات المُلك في مصر القديمة. وتمتد ذراع الملك اليسرى بطول جسمه لتلامس اليد اليمنى للمعبودة \"سخمت\". تذكر نصوص التمثال بوضوح اسم المعبود \"حرشف\"، ويبدو أن التمثال كان في الأصل يصوره مكان المعبودة \"سخمت\". كما يوجد على القائم الخلفي للتمثال تسعة أعمدة رأسية من النصوص تشير إلى الملك رمسيس الثاني بكونه \"محبوب\" المعبودات: بتاح، حورس، حرشف، باستت، آتوم، وآمون-رع."
+      },
+      "images": [
+        {
+          "local_path": "images/gem/artefacts/gem-45815_statue-of-god-ptah-king-ramesses-ii-and-sekhmet_1.jpg",
+          "source_url": "https://cdn.gem.eg/media/4728/45815.jpeg",
+          "alt": {
+            "en": "Statue of God Ptah, King Ramesses II  and Goddess Sekhmet",
+            "ar": "تمثال المعبود بتاح والملك رمسيس الثاني مع المعبودة سخمت"
+          }
+        }
+      ],
+      "is_collection_highlight": true,
+      "source_url": {
+        "en": "https://gem.eg/en/collection/artefacts/statue-of-god-ptah-king-ramesses-ii-and-sekhmet",
+        "ar": "https://gem.eg/ar/collection/artefacts/statue-of-god-ptah-king-ramesses-ii-and-sekhmet"
+      },
+      "governance": {
+        "source": "Grand Egyptian Museum official website (gem.eg)",
+        "publisher": "Grand Egyptian Museum",
+        "approval_status": "Draft",
+        "language_status": {
+          "en": "available",
+          "ar": "available"
+        },
+        "owner_reviewer": null,
+        "updated_at": "2026-11-27",
+        "rights": "© Grand Egyptian Museum. No open licence stated; for internal project use. Confirm reuse rights before public release."
+      }
+    },
+    {
+      "artefact_id": "gem-48136",
+      "slug": "colossus-of-a-ptolemaic-king-1",
+      "gem_number": 48136,
+      "name": {
+        "en": "Colossus of a Ptolemaic King",
+        "ar": "تمثال لملك بطلمي"
+      },
+      "alternative_names": {
+        "en": [],
+        "ar": []
+      },
+      "gallery": {
+        "gallery_id": "gal-02",
+        "en": "Grand Hall",
+        "ar": "البهو العظيم"
+      },
+      "era": {
+        "era_id": "ptolemaic",
+        "en": "Ptolemaic",
+        "ar": "البطلمي"
+      },
+      "dynasty": {
+        "number": null,
+        "ar": null
+      },
+      "provenance": {
+        "region": {
+          "en": "Alexandria",
+          "ar": "الأسكندرية"
+        },
+        "area": {
+          "en": null,
+          "ar": null
+        }
+      },
+      "material": {
+        "en": "Granite",
+        "ar": "الجرانيت"
+      },
+      "dimensions": {
+        "height_cm": 500.0,
+        "width_cm": 75.0,
+        "length_cm": 150.0
+      },
+      "description": {
+        "en": "Underwater excavations at the site of Thonis-Heracleion (Abuqir Bay), northeast of Alexandria, led to the discovery of colossal statues, architectural elements, jewellery, coins, ritual objects, as well as ceramics, all of which speak of the glory of that city and the magnificence of its temples. Among the recovered objects was this granite colossal statue of a Ptolemaic king in Egyptian style, wearing a double crown and a royal shendyt kilt. The king stands with the left leg advanced, his arms held close to his sides and his right fist holds a small cylinder. The five-metre-tall colossus that originally stood outside a temple dedicated to Amun-Gereb at Thonis-Heracleion visited Europe and the United States as part of the ‘Sunken Cities’ temporary exhibition and is now permanently on display at the Grand Egyptian Museum.",
+        "ar": "كشفت حفائر الآثار الغارقة في منطقة هيراكليون (خليج أبي قير) الأثرية الواقعة شمال شرق مدينة الإسكندرية عن عددٍ من التماثيل، والعناصر المعمارية، والحلي، والمسكوكات المعدنية، والأدوات الفخارية، والتي تشهد جميعها على عظمة هذه المدينة الغارقة وثراء معابدها القديمة. ومن بين الآثار المكتشفة هذا التمثال الجرانيتي العملاق الذي يبلغ ارتفاعه خمسة أمتار، والذي كان يقف في الأصل خارج المعبد المهيب المخصص للمعبود آمون في مدينة هيراكليون. ويصور التمثال أحد ملوك البطالمة في هيئة ملك مصري يرتدي التاج المزدوج، والنقبة الملكية، تتقدمه ساقه اليسرى، ويتدلى ذراعاه بجانب جسمه. وقد زار التمثال أكثر من مدينة أوروبية وأمريكية كجزء من المعرض المؤقت \"المدن الغارقة\" قبل أن يصل إلى معرضه الدائم بالمتحف المصري الكبير."
+      },
+      "images": [
+        {
+          "local_path": "images/gem/artefacts/gem-48136_colossus-of-a-ptolemaic-king-1_1.jpg",
+          "source_url": "https://cdn.gem.eg/media/5015/king.jpeg",
+          "alt": {
+            "en": "Colossus of a Ptolemaic King",
+            "ar": "تمثال لملك بطلمي"
+          }
+        }
+      ],
+      "is_collection_highlight": false,
+      "source_url": {
+        "en": "https://gem.eg/en/collection/artefacts/colossus-of-a-ptolemaic-king-1",
+        "ar": "https://gem.eg/ar/collection/artefacts/colossus-of-a-ptolemaic-king-1"
+      },
+      "governance": {
+        "source": "Grand Egyptian Museum official website (gem.eg)",
+        "publisher": "Grand Egyptian Museum",
+        "approval_status": "Draft",
+        "language_status": {
+          "en": "available",
+          "ar": "available"
+        },
+        "owner_reviewer": null,
+        "updated_at": "2026-11-27",
+        "rights": "© Grand Egyptian Museum. No open licence stated; for internal project use. Confirm reuse rights before public release."
+      }
+    },
+    {
+      "artefact_id": "gem-48137",
+      "slug": "colossus-of-a-ptolemaic-queen",
+      "gem_number": 48137,
+      "name": {
+        "en": "Colossus of a Ptolemaic Queen",
+        "ar": "تمثال لملكة بطلمية"
+      },
+      "alternative_names": {
+        "en": [],
+        "ar": []
+      },
+      "gallery": {
+        "gallery_id": "gal-02",
+        "en": "Grand Hall",
+        "ar": "البهو العظيم"
+      },
+      "era": {
+        "era_id": "ptolemaic",
+        "en": "Ptolemaic",
+        "ar": "البطلمي"
+      },
+      "dynasty": {
+        "number": null,
+        "ar": null
+      },
+      "provenance": {
+        "region": {
+          "en": "Alexandria",
+          "ar": "الأسكندرية"
+        },
+        "area": {
+          "en": null,
+          "ar": null
+        }
+      },
+      "material": {
+        "en": "Granite",
+        "ar": "الجرانيت"
+      },
+      "dimensions": {
+        "height_cm": 425.0,
+        "width_cm": 141.0,
+        "length_cm": 168.0
+      },
+      "description": {
+        "en": "This granite colossus was recovered through underwater excavations at the sunken city of Thonis-Heracleion (Abuqir Bay) that gradually disappeared under the waters of the Mediterranean due to a series of earthquakes and tidal waves. The colossus shows a Ptolemaic queen wearing a tripartite hair wig, a finely pleated dress and a shawl whose ends are knotted around her waist. A sun disk between two horns and a two-feathered crown above her head presents her as the goddess Isis. Together with another colossus representing a Ptolemaic king, the two statues originally stood outside a temple dedicated to god Amun-Gereb at Thonis-Heracleion. The archaeological material excavated from Thonis-Heracleion clearly reflects the importance of the now sunken city whose harbours once controlled all trade into Egypt.",
+        "ar": "اكتشف هذا التمثال الجرانيتي العملاق ضمن مجموعة من التماثيل واللوحات والحلي والمسكوكات المعدنية وذلك من خلال الحفائر التي أجريت في منطقة خليج أبي قير بشمال شرق الإسكندرية، والتي كشفت عن أسرر مدينة هيراكليون الأثرية الغارقة. ويصور التمثال ملكة بطلمية في هيئة الإلهة ايزيس ترتدي باروكة شعر ثلاثية، ورداءًا، وشالًا معقودًا حول خصرها، ويعلو رأسها قرص الشمس بين قرني بقرة وتاج من ريشتين."
+      },
+      "images": [
+        {
+          "local_path": "images/gem/artefacts/gem-48137_colossus-of-a-ptolemaic-queen_1.jpg",
+          "source_url": "https://cdn.gem.eg/media/5016/queen.jpeg",
+          "alt": {
+            "en": "Colossus of a Ptolemaic Queen",
+            "ar": "تمثال لملكة بطلمية"
+          }
+        }
+      ],
+      "is_collection_highlight": false,
+      "source_url": {
+        "en": "https://gem.eg/en/collection/artefacts/colossus-of-a-ptolemaic-queen",
+        "ar": "https://gem.eg/ar/collection/artefacts/colossus-of-a-ptolemaic-queen"
+      },
+      "governance": {
+        "source": "Grand Egyptian Museum official website (gem.eg)",
+        "publisher": "Grand Egyptian Museum",
+        "approval_status": "Draft",
+        "language_status": {
+          "en": "available",
+          "ar": "available"
+        },
+        "owner_reviewer": null,
+        "updated_at": "2026-11-27",
+        "rights": "© Grand Egyptian Museum. No open licence stated; for internal project use. Confirm reuse rights before public release."
+      }
+    }
+  ]
+}

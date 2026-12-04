@@ -1,0 +1,479 @@
+{
+  "source": "https://gem.eg/en/collection/",
+  "retrieved_at": "2026-11-27T09:11:10.325Z",
+  "count": 6,
+  "galleries": [
+    {
+      "gallery_id": "gal-01",
+      "slug": "hanging-obelisk",
+      "name": {
+        "en": "Hanging Obelisk",
+        "ar": "المسلة المُعلقة"
+      },
+      "themes": [
+        {
+          "theme_id": "theme-8483",
+          "slug": "the-hanging-obelisk",
+          "title": {
+            "en": "Hanging Obelisk",
+            "ar": "ميدان المسلة المُعلقة"
+          },
+          "description": {
+            "en": "It is the first elevated obelisk in Egypt, placed in a 30,000-metre piazza in front of the main entrance of the Grand Egyptian Museum (GEM) - making it the first artefact to welcome visitors. It is a unique architectural and archaeological design that reflects the genius of Egyptians in the past, present, and future.",
+            "ar": "إنها أول مسلة معلقة في مصر ، وضعت في ساحة 30،000 متر أمام المدخل الرئيس للمتحف المصري الكبير لتكون أول ما يستقبلك، وهو يعتبر تصميمًا معماريًّا وأثريًا فريدًا يعكس عبقرية المصريين في الماضي والحاضر والمستقبل ."
+          },
+          "image": {
+            "local_path": "images/gem/themes/hanging-obelisk__the-hanging-obelisk.jpg",
+            "source_url": "https://cdn.gem.eg/media/4272/untitled-2.jpeg",
+            "alt": {
+              "en": "Hanging Obelisk",
+              "ar": "ميدان المسلة المُعلقة"
+            }
+          },
+          "source_url": {
+            "en": "https://gem.eg/en/collection/hanging-obelisk/the-hanging-obelisk/",
+            "ar": "https://gem.eg/ar/collection/hanging-obelisk/the-hanging-obelisk/"
+          }
+        }
+      ],
+      "source_url": {
+        "en": "https://gem.eg/en/collection/hanging-obelisk/",
+        "ar": "https://gem.eg/ar/collection/hanging-obelisk/"
+      },
+      "highlight_artefact_ids": [
+        "gem-21331"
+      ]
+    },
+    {
+      "gallery_id": "gal-02",
+      "slug": "grand-hall",
+      "name": {
+        "en": "Grand Hall",
+        "ar": "البهو العظيم"
+      },
+      "themes": [
+        {
+          "theme_id": "theme-9283",
+          "slug": "grand-hall",
+          "title": {
+            "en": "Grand Hall",
+            "ar": "البهو العظيم"
+          },
+          "description": {
+            "en": "Unrivaled in the ancient world, colossal statues are among the most distinctive phenomena in ancient Egypt. Through the quarrying and fashioning of these gigantic monoliths, the ancient Egyptians showed veneration to their divinised rulers. Royal colossi possibly also played the role of active intermediaries between mankind and the gods. Stand at the feet of awe-inspiring royal colossi in the Grand Hall, a dramatic space where visitors are first welcomed before they begin their tour to the Grand Egyptian Museum.",
+            "ar": "تعد التماثيل العملاقة التي لا يوجد لها مثيل في العالم من أبرز ملامح الفن المصري القديم التي أظهر المصريون من خلالها التبجيل لحكامهم. شاهد التماثيل الملكية المهيبة المعروضة بالبهو العظيم في بداية جولتك بالمتحف المصري الكبير."
+          },
+          "image": {
+            "local_path": "images/gem/themes/grand-hall__grand-hall.jpg",
+            "source_url": "https://cdn.gem.eg/media/4807/grand-hall.jpeg",
+            "alt": {
+              "en": "Grand Hall",
+              "ar": "البهو العظيم"
+            }
+          },
+          "source_url": {
+            "en": "https://gem.eg/en/collection/grand-hall/grand-hall/",
+            "ar": "https://gem.eg/ar/collection/grand-hall/grand-hall/"
+          }
+        }
+      ],
+      "source_url": {
+        "en": "https://gem.eg/en/collection/grand-hall/",
+        "ar": "https://gem.eg/ar/collection/grand-hall/"
+      },
+      "highlight_artefact_ids": [
+        "gem-00001",
+        "gem-22711",
+        "gem-48136",
+        "gem-48137"
+      ]
+    },
+    {
+      "gallery_id": "gal-03",
+      "slug": "grand-stairs",
+      "name": {
+        "en": "Grand Stairs",
+        "ar": "الدَّرج العظيم"
+      },
+      "themes": [
+        {
+          "theme_id": "theme-5430",
+          "slug": "royal-image",
+          "title": {
+            "en": "Royal image",
+            "ar": "الهيئة الملكية"
+          },
+          "description": {
+            "en": "Monumental in size and expertly carved in stone as a legacy of power, the majestic authority of ancient Egyptian kings and queens is fully displayed on the GEM’s Grand Stairs.",
+            "ar": "شاهد السلطة المهيبة لملوك وملكات مصر القديمة، تجسدها تماثيلهم الحجرية الضخمة المنحوتة ببراعة متناهية، والمعروضة بالكامل على الدرج العظيم بالمتحف المصري الكبير."
+          },
+          "image": {
+            "local_path": "images/gem/themes/grand-stairs__royal-image.jpg",
+            "source_url": "https://cdn.gem.eg/media/2928/royal-image.jpeg",
+            "alt": {
+              "en": "Royal image",
+              "ar": "الهيئة الملكية"
+            }
+          },
+          "source_url": {
+            "en": "https://gem.eg/en/collection/grand-stairs/royal-image/",
+            "ar": "https://gem.eg/ar/collection/grand-stairs/royal-image/"
+          }
+        },
+        {
+          "theme_id": "theme-5427",
+          "slug": "divine-houses",
+          "title": {
+            "en": "Divine Houses",
+            "ar": "الدور المقدسة"
+          },
+          "description": {
+            "en": "Temple construction and maintenance were among the chief obligations of kings in ancient Egypt. Sustaining the gods was deemed essential to maintain the divine order of the universe. Explore the splendid architectural elements of Egyptian temples that grace the GEM’S Grand Stairs.",
+            "ar": "اهتم ملوك مصر العظام بتشييد المعابد؛ لما لها من أهمية في الحفاظ على النظام الإلهي للكون. شاهد العناصر المعمارية الرائعة للمعابد المصرية القديمة، التي تزين الدرج العظيم بالمتحف المصري الكبير."
+          },
+          "image": {
+            "local_path": "images/gem/themes/grand-stairs__divine-houses.jpg",
+            "source_url": "https://cdn.gem.eg/media/2927/diving-house.jpeg",
+            "alt": {
+              "en": "Divine Houses",
+              "ar": "الدور المقدسة"
+            }
+          },
+          "source_url": {
+            "en": "https://gem.eg/en/collection/grand-stairs/divine-houses/",
+            "ar": "https://gem.eg/ar/collection/grand-stairs/divine-houses/"
+          }
+        },
+        {
+          "theme_id": "theme-5421",
+          "slug": "gods-and-kings",
+          "title": {
+            "en": "Gods and Kings",
+            "ar": "الملوك والمعبودات"
+          },
+          "description": {
+            "en": "The concept of kingship in ancient Egypt centred on kings being the earthly manifestations of the divine. Through an impressive display, the GEM’s Grand Stairs tell the story of perpetual reciprocity and harmony between kings and gods in ancient Egypt.",
+            "ar": "اعْتُبِر الملك في مصر القديمة تجسيدًا للمعبود، وظلًا له على الأرض. وتُصور القطع الأثرية المعروضة على الدرج العظيم هذه العلاقة المتبادلة والمتناغمة بين الملوك والمعبودات في مصر القديمة."
+          },
+          "image": {
+            "local_path": "images/gem/themes/grand-stairs__gods-and-kings.jpg",
+            "source_url": "https://cdn.gem.eg/media/2925/gods-kings.jpeg",
+            "alt": {
+              "en": "Gods and Kings",
+              "ar": "الملوك والمعبودات"
+            }
+          },
+          "source_url": {
+            "en": "https://gem.eg/en/collection/grand-stairs/gods-and-kings/",
+            "ar": "https://gem.eg/ar/collection/grand-stairs/gods-and-kings/"
+          }
+        },
+        {
+          "theme_id": "theme-5424",
+          "slug": "journey-to-eternity",
+          "title": {
+            "en": "Journey to Eternity",
+            "ar": "رحلة إلى الأبدية"
+          },
+          "description": {
+            "en": "To the ancient Egyptians, ‘Death was only the beginning’. Explore ancient Egyptian funerary customs through iconic artefacts that prepared the dead for their journey to eternity.",
+            "ar": "لم يكن الموت لدى المصري القديم سوى بداية لرحلة الأبدية. تعرف معنا على بعض القطع الأثرية المميزة، التي صنعها المصري القديم؛ كي يتأهب لرحلة الخلود."
+          },
+          "image": {
+            "local_path": "images/gem/themes/grand-stairs__journey-to-eternity.jpg",
+            "source_url": "https://cdn.gem.eg/media/2926/jouney-to-eler.jpeg",
+            "alt": {
+              "en": "Journey to Eternity",
+              "ar": "الملوك و الدولة"
+            }
+          },
+          "source_url": {
+            "en": "https://gem.eg/en/collection/grand-stairs/journey-to-eternity/",
+            "ar": "https://gem.eg/ar/collection/grand-stairs/journey-to-eternity/"
+          }
+        }
+      ],
+      "source_url": {
+        "en": "https://gem.eg/en/collection/grand-stairs/",
+        "ar": "https://gem.eg/ar/collection/grand-stairs/"
+      },
+      "highlight_artefact_ids": [
+        "gem-45815",
+        "gem-45251",
+        "gem-21359",
+        "gem-04701"
+      ]
+    },
+    {
+      "gallery_id": "gal-04",
+      "slug": "tutankhamun-galleries",
+      "name": {
+        "en": "Tutankhamun Galleries",
+        "ar": "قاعات عرض كنوز توت عنخ آمون"
+      },
+      "themes": [
+        {
+          "theme_id": "theme-5401",
+          "slug": "discovery",
+          "title": {
+            "en": "Discovery",
+            "ar": "الاكتشاف"
+          },
+          "description": {
+            "en": "Experience the archaeological discovery of the tomb of King Tutankhamun in 1922 by Howard Carter and his team members, sponsored by Lord Carnarvon, through an exciting display of the artefacts of the Golden Pharaoh.",
+            "ar": "تَعرَّف على قصة الكشف الأثري لمقبرة الملك توت عنخ آمون في عام 1922، بواسطة هوارد كارتر وأعضاء فريقه برعاية اللورد كارنارفون، وذلك من خلال العرض الشائق للقطع الأثرية للفرعون الذهبي."
+          },
+          "image": {
+            "local_path": "images/gem/themes/tutankhamun-galleries__discovery.jpg",
+            "source_url": "https://cdn.gem.eg/media/2916/discovery.jpeg",
+            "alt": {
+              "en": "Discovery",
+              "ar": "الاكتشاف"
+            }
+          },
+          "source_url": {
+            "en": "https://gem.eg/en/collection/tutankhamun-galleries/discovery/",
+            "ar": "https://gem.eg/ar/collection/tutankhamun-galleries/discovery/"
+          }
+        },
+        {
+          "theme_id": "theme-6691",
+          "slug": "identity",
+          "title": {
+            "en": "Identity",
+            "ar": "الهُوِيَّة"
+          },
+          "description": {
+            "en": "Explore King Tutankhamun’s identity, family and the possible cause of his death in light of scientific studies based on the latest available evidence.",
+            "ar": "تَعرَّف على هوية الملك توت عنخ آمون، وعائلته، وسبب وفاته المحتمل، وذلك في ضوء الدراسات العلمية المبنية على أحدث الأدلة المتاحة."
+          },
+          "image": {
+            "local_path": "images/gem/themes/tutankhamun-galleries__identity.jpg",
+            "source_url": "https://cdn.gem.eg/media/3263/identity.jpeg",
+            "alt": {
+              "en": "Identity",
+              "ar": "الهُوِيَّة"
+            }
+          },
+          "source_url": {
+            "en": "https://gem.eg/en/collection/tutankhamun-galleries/identity/",
+            "ar": "https://gem.eg/ar/collection/tutankhamun-galleries/identity/"
+          }
+        },
+        {
+          "theme_id": "theme-6697",
+          "slug": "funeral",
+          "title": {
+            "en": "Funeral",
+            "ar": "الجنازة"
+          },
+          "description": {
+            "en": "Examine some of the astonishing funerary equipment of King Tutankhamun including the coffins and shrines that protected his mummy and ensured his successful passage to the afterlife.",
+            "ar": "شاهد بعضًا من الأثاث الجنائزي الرائع للملك توت عنخ آمون، مثل التوابيت والمقاصير، التي حفظت مومياء الملك؛ لتُسهِّل بذلك عبوره إلى العالم الآخر."
+          },
+          "image": {
+            "local_path": "images/gem/themes/tutankhamun-galleries__funeral.jpg",
+            "source_url": "https://cdn.gem.eg/media/3265/funeral.jpeg",
+            "alt": {
+              "en": "Funeral",
+              "ar": "الطقوس الجنائزية"
+            }
+          },
+          "source_url": {
+            "en": "https://gem.eg/en/collection/tutankhamun-galleries/funeral/",
+            "ar": "https://gem.eg/ar/collection/tutankhamun-galleries/funeral/"
+          }
+        },
+        {
+          "theme_id": "theme-6700",
+          "slug": "lifestyle",
+          "title": {
+            "en": "Lifestyle",
+            "ar": "أسلوب الحياة"
+          },
+          "description": {
+            "en": "Explore the well-crafted artefacts of King Tutankhamun that vividly highlight different aspects of his daily life.",
+            "ar": "استكشف القطع الأثرية متقنة الصنع للملك توت عنخ آمون، والتي تسلط الضوء بوضوح على جوانب مختلفة من حياته اليومية."
+          },
+          "image": {
+            "local_path": "images/gem/themes/tutankhamun-galleries__lifestyle.jpg",
+            "source_url": "https://cdn.gem.eg/media/3266/life-style.jpeg",
+            "alt": {
+              "en": "Lifestyle",
+              "ar": "الحياة اليومية"
+            }
+          },
+          "source_url": {
+            "en": "https://gem.eg/en/collection/tutankhamun-galleries/lifestyle/",
+            "ar": "https://gem.eg/ar/collection/tutankhamun-galleries/lifestyle/"
+          }
+        },
+        {
+          "theme_id": "theme-6694",
+          "slug": "rebirth",
+          "title": {
+            "en": "Rebirth",
+            "ar": "البعث"
+          },
+          "description": {
+            "en": "Journey with the Golden Pharoah into the afterlife exploring his funerary furniture that secured his needs for eternity.",
+            "ar": "تَعرَّف من خلال الأثاث الجنائزي للملك الذهبي على استعدادات رحلته الأبدية نحو الخلود."
+          },
+          "image": {
+            "local_path": "images/gem/themes/tutankhamun-galleries__rebirth.jpg",
+            "source_url": "https://cdn.gem.eg/media/3264/rebirth.jpeg",
+            "alt": {
+              "en": "Rebirth",
+              "ar": "البعث"
+            }
+          },
+          "source_url": {
+            "en": "https://gem.eg/en/collection/tutankhamun-galleries/rebirth/",
+            "ar": "https://gem.eg/ar/collection/tutankhamun-galleries/rebirth/"
+          }
+        }
+      ],
+      "source_url": {
+        "en": "https://gem.eg/en/collection/tutankhamun-galleries/",
+        "ar": "https://gem.eg/ar/collection/tutankhamun-galleries/"
+      },
+      "highlight_artefact_ids": [
+        "gem-00008",
+        "gem-04573",
+        "gem-00017",
+        "gem-00047"
+      ]
+    },
+    {
+      "gallery_id": "gal-05",
+      "slug": "main-galleries",
+      "name": {
+        "en": "Main Galleries",
+        "ar": "قاعات العرض الرئيسة"
+      },
+      "themes": [
+        {
+          "theme_id": "theme-8867",
+          "slug": "society",
+          "title": {
+            "en": "Society",
+            "ar": "المجتمع"
+          },
+          "description": {
+            "en": "Ancient Lives…learn about the rich diversity of ancient Egyptian society through the remarkable artefacts made by the ancient Egyptians.",
+            "ar": "تَعرَّف على التنوع الثري للمجتمع المصري القديم بشكل كامل، من خلال الأدوات التي صنعها المصري القديم."
+          },
+          "image": {
+            "local_path": "images/gem/themes/main-galleries__society.jpg",
+            "source_url": "https://cdn.gem.eg/media/4582/socity1180.jpeg",
+            "alt": {
+              "en": "Society",
+              "ar": "المجتمع"
+            }
+          },
+          "source_url": {
+            "en": "https://gem.eg/en/collection/main-galleries/society/",
+            "ar": "https://gem.eg/ar/collection/main-galleries/society/"
+          }
+        },
+        {
+          "theme_id": "theme-8865",
+          "slug": "kingship",
+          "title": {
+            "en": "Kingship",
+            "ar": "الملكية"
+          },
+          "description": {
+            "en": "Explore the origin of kingship, the role of queens and the world of the royal family in ancient Egypt through the GEM’S exceptional collections dating from Prehistoric times to the Roman Period.",
+            "ar": "اكتشف أصول الملكية ودور الملكات وأفراد الأسرة الملكية في مصر القديمة من خلال مقتنيات المتحف المصري الكبير الأثرية المتميزة التي تعود إلى عصور ما قبل التاريخ حتى العصر الروماني."
+          },
+          "image": {
+            "local_path": "images/gem/themes/main-galleries__kingship.jpg",
+            "source_url": "https://cdn.gem.eg/media/4581/kingship.jpeg",
+            "alt": {
+              "en": "Kingship",
+              "ar": "الملكية"
+            }
+          },
+          "source_url": {
+            "en": "https://gem.eg/en/collection/main-galleries/kingship/",
+            "ar": "https://gem.eg/ar/collection/main-galleries/kingship/"
+          }
+        },
+        {
+          "theme_id": "theme-8863",
+          "slug": "beliefs",
+          "title": {
+            "en": "Beliefs",
+            "ar": "المعتقدات الدينية"
+          },
+          "description": {
+            "en": "Every aspect of the ancient Egyptian civilization was a true manifestation of their religious beliefs. Find out more about how a set of religious beliefs evolved over the centuries and gradually shaped the life shared by the People of the Nile.",
+            "ar": "تعكس مظاهر الحضارة المصرية القديمة الأثر الواضح للفكر الديني عند المصري القديم. اكتشف المزيد حول الفكر الديني في مصر القديمة، وتطوره تدريجيًّا عبر العصور؛ ليصبح موجِّهًا لجوانب الحياة المختلفة في المجتمع المصري القديم."
+          },
+          "image": {
+            "local_path": "images/gem/themes/main-galleries__beliefs.jpg",
+            "source_url": "https://cdn.gem.eg/media/4580/beliefs.jpeg",
+            "alt": {
+              "en": "Beliefs",
+              "ar": "المعتقدات الدينية"
+            }
+          },
+          "source_url": {
+            "en": "https://gem.eg/en/collection/main-galleries/beliefs/",
+            "ar": "https://gem.eg/ar/collection/main-galleries/beliefs/"
+          }
+        }
+      ],
+      "source_url": {
+        "en": "https://gem.eg/en/collection/main-galleries/",
+        "ar": "https://gem.eg/ar/collection/main-galleries/"
+      },
+      "highlight_artefact_ids": [
+        "gem-02375",
+        "gem-02564",
+        "gem-02555",
+        "gem-09276"
+      ]
+    },
+    {
+      "gallery_id": "gal-06",
+      "slug": "khufus-boats-museum",
+      "name": {
+        "en": "Khufu's Boats Museum",
+        "ar": "متحف مراكب الملك خوفو"
+      },
+      "themes": [
+        {
+          "theme_id": "theme-8664",
+          "slug": "khufus-boats-museum",
+          "title": {
+            "en": "Khufu's Boats",
+            "ar": "مراكب الملك خوفو"
+          },
+          "description": {
+            "en": "The funerary complex of the Great Pyramid of King Khufu at Giza yielded five boat pits, of which three empty pits were discovered outside the mortuary temple of the pyramid and to the north of its causeway.\n\nIn 1954, while clearing the sand and debris that had accumulated opposite the southern side of the pyramid, two sealed pits were discovered, inside which were found the dismantled wood of King Khufu's boats.\n\nThe first boat was discovered buried in a pit under limestone blocks. It took more than 10 years to reassemble the first boat, which is a huge wooden structure with a total length of 42.32 meters.\n\nSeveral plans to relocate the boat were proposed since the 1970s, but concerns over the risks of dismantling it prevented execution. In 2019, a decision was made to transport the entire boat intact to the Grand Egyptian Museum, following extensive engineering and archaeological studies to ensure its safety during the move. Preparations included reinforcing the transport platform, constructing a large protective steel structure, performing precise conservation and sterilization work, and running simulation tests using a specialized smart vehicle.\n\nThe move was successfully completed over three days in August 2021. The boat was transported over a distance of 8 kilometers to the Grand Egyptian Museum and lifted into the new building using a massive crane. This historic move aimed to safeguard one of humanity’s oldest and most important organic artefacts, provide it with a modern and secure museum environment worthy of its exceptional value, eliminate visual disruption around the pyramid, and offer the public a world-class museum experience.\n\nThe extraction of the wooden pieces of the second boat began in 2014.\n\nThe second boat has been excavated, conserved and transported to the GEM, where visitors will be able to witness its real-time conservation and reconstruction as part of a dynamic display.\n\nThe two boats of King Khufu will be displayed in a separate museum building on the campus of the Grand Egyptian Museum, specially designed to highlight the two unique monuments considered among the oldest wooden boats and organic relics known in the history of humankind. The function of those boats is still disputed.\n\nIt is, however, generally assumed that they were either used as transport boats during the king’s funeral or were intended for use in the otherworldly voyage of King Khufu in the company of the sun god Re.",
+            "ar": "يُعَدّ مركب الملك خوفو، من أقدم و أكبر الآثار العضوية المعروفة في تاريخ البشرية، وأفضلها حفظًا، حيث صُنِع من خشب الأَرْز، إلى جانب أنواع أخرى من الأخشاب. يبلغ أقصى طول للمركب، من حافة المقدِّمة إلى حافة المؤخرة حوالي 42.32 مترًا.\n\nضمت المنطقة المحيطة بالهرم الأكبر للملك خوفو في هضبة الجيزة خمس حفر للمراكب، منها ثلاث حفر فارغة عثر عليها خارج المعبد الجنائزي للهرم وإلى الشمال من الطريق الصاعد. وفي عام 1954، وأثناء إزالة الرمال والرديم المتراكم مقابل الجانب الجنوبي للهرم، تم اكتشاف حفرتين أخريين حيث عثر بداخلهما على الخشب المفكك لاثنين من مراكب الملك خوفو. تم اكتشاف المركب الأول مدفونًا تحت كتل من الحجر الجيري، واستغرق أكثر من عشر سنوات لإعادة تجميعه.\n\nوعلى مدار عقود، طُرحت عدة محاولات لنقله منذ السبعينيات، إلا أن صعوبة تفكيكه وخطورة ذلك على سلامته، حالت دون التنفيذ. وفي عام 2019، تقرر نقله بالكامل دون تفكيك، إلى المتحف المصري الكبير، بعد دراسات هندسية وأثرية مكثفة؛ لضمان سلامة الأثر أثناء النقل. شملت التحضيرات تعزيز المنصة الحاملة للمركب، وتصميم هيكل فولاذي ضخم لحمايته، وتنفيذ أعمال ترميم وتعقيم دقيقة، إلى جانب تجارب محاكاة، باستخدام عربة ذكية متخصصة. وتمت عملية النقل بنجاح، على مدار ثلاثة أيام في أغسطس 2021، حيث قَطَعَت المركبة مسافة 8 كيلومترات، حتى وصولها إلى المتحف المصري الكبير، وتم رفعها إلى داخل المبنى الجديد، باستخدام ونش ضخم. جاءت هذه الخطوة التاريخية؛ لحماية أحد أقدم وأهم الآثار العضوية في التاريخ البشري، وتوفير بيئة متحفية حديثة وآمنة، تليق بقيمته الاستثنائية، مع إزالة التشويه البصري من محيط الهرم، وتقديم تجربة متحفية عالمية المستوى للجمهور.\n\nبدأ استخراج القطع الخشبية للمركب الثاني في عام 2014 وتم ترميمه ونقله إلى المتحف المصري الكبير، حيث سيتمكن الزوار من مشاهدة عملية ترميمه وإعادة تركيبه كجزء من العرض المتحفي التفاعلي.\n\nتعرض مراكب الملك خوفو في مبنى متحفي منفصل بداخل المتحف المصري الكبير صمم خصيصًا لتسليط الضوء على هذا الأثر الفريد الذي يعد من بين أقدم المراكب الخشبية المعروفة. ويعتقد أن المراكب الخشبية للملك خوفو قد استخدمت أثناء جنازة الملك أو أنها خصصت للاستخدام في رحلته للعالم الآخر بصحبة معبود الشمس رع."
+          },
+          "image": {
+            "local_path": "images/gem/themes/khufus-boats-museum__khufus-boats-museum.jpg",
+            "source_url": "https://cdn.gem.eg/media/4415/khufus-boats-museum.jpeg",
+            "alt": {
+              "en": "Khufu's Boats",
+              "ar": "مراكب الملك خوفو"
+            }
+          },
+          "source_url": {
+            "en": "https://gem.eg/en/collection/khufus-boats-museum/khufus-boats-museum/",
+            "ar": "https://gem.eg/ar/collection/khufus-boats-museum/khufus-boats-museum/"
+          }
+        }
+      ],
+      "source_url": {
+        "en": "https://gem.eg/en/collection/khufus-boats-museum/",
+        "ar": "https://gem.eg/ar/collection/khufus-boats-museum/"
+      },
+      "highlight_artefact_ids": []
+    }
+  ]
+}

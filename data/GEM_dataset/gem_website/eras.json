@@ -1,0 +1,82 @@
+{
+  "note": "Derived from the 'Period' field of the GEM artefact pages (only eras present in the 19 published artefacts).",
+  "eras": [
+    {
+      "era_id": "new-kingdom",
+      "name": {
+        "en": "New Kingdom",
+        "ar": "الدولة الحديثة"
+      },
+      "dynasties": [
+        18,
+        19
+      ],
+      "artefact_ids": [
+        "gem-00001",
+        "gem-00008",
+        "gem-00017",
+        "gem-00047",
+        "gem-04573",
+        "gem-04701",
+        "gem-21331",
+        "gem-22711",
+        "gem-45251",
+        "gem-45815"
+      ]
+    },
+    {
+      "era_id": "middle-kingdom",
+      "name": {
+        "en": "Middle Kingdom",
+        "ar": "الدولة الوسطى"
+      },
+      "dynasties": [
+        11,
+        12
+      ],
+      "artefact_ids": [
+        "gem-00804",
+        "gem-09276",
+        "gem-39209"
+      ]
+    },
+    {
+      "era_id": "late-period",
+      "name": {
+        "en": "Late Period",
+        "ar": "العصر المتأخر"
+      },
+      "dynasties": [
+        26
+      ],
+      "artefact_ids": [
+        "gem-02375"
+      ]
+    },
+    {
+      "era_id": "graeco-roman",
+      "name": {
+        "en": "Graeco-Roman",
+        "ar": "اليوناني - الروماني"
+      },
+      "dynasties": [],
+      "artefact_ids": [
+        "gem-02555",
+        "gem-02564"
+      ]
+    },
+    {
+      "era_id": "ptolemaic",
+      "name": {
+        "en": "Ptolemaic",
+        "ar": "البطلمي"
+      },
+      "dynasties": [],
+      "artefact_ids": [
+        "gem-21359",
+        "gem-48136",
+        "gem-48137"
+      ]
+    }
+  ]
+}

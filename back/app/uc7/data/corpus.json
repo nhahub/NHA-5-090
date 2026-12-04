@@ -1,0 +1,351 @@
+{
+ "sources": {
+  "s-001": {
+   "title": "Khufu",
+   "pub": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Khufu",
+   "lic": "CC BY-SA 4.0 (attribution required)"
+  },
+  "s-002": {
+   "title": "Khufu",
+   "pub": "Encyclopaedia Britannica",
+   "url": "https://www.britannica.com/biography/Khufu",
+   "lic": "paraphrased only; check reuse terms"
+  },
+  "s-003": {
+   "title": "Great Pyramid of Giza",
+   "pub": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+   "lic": "CC BY-SA 4.0 (attribution required)"
+  },
+  "s-004": {
+   "title": "Ahmose I",
+   "pub": "Encyclopaedia Britannica",
+   "url": "https://www.britannica.com/biography/Ahmose-I",
+   "lic": "paraphrased only; check reuse terms"
+  },
+  "s-005": {
+   "title": "Ahmose I",
+   "pub": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ahmose_I",
+   "lic": "CC BY-SA 4.0 (attribution required)"
+  },
+  "s-006": {
+   "title": "Ahmose (Digital Egypt)",
+   "pub": "UCL",
+   "url": "https://www.ucl.ac.uk/museums-static/digitalegypt//chronology/ahmose.html",
+   "lic": "check reuse terms"
+  },
+  "s-007": {
+   "title": "No one expected this pharaoh to found Egypt's most powerful dynasty",
+   "pub": "National Geographic",
+   "url": "https://www.nationalgeographic.com/culture/people/reference/ahmose-i/",
+   "lic": "paraphrased only; check reuse terms"
+  },
+  "s-008": {
+   "title": "Cleopatra",
+   "pub": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cleopatra",
+   "lic": "CC BY-SA 4.0 (attribution required)"
+  },
+  "s-009": {
+   "title": "Cleopatra (queen of Egypt)",
+   "pub": "Encyclopaedia Britannica",
+   "url": "https://www.britannica.com/biography/Cleopatra-queen-of-Egypt",
+   "lic": "paraphrased only; check reuse terms"
+  },
+  "s-010": {
+   "title": "Reign of Cleopatra",
+   "pub": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Reign_of_Cleopatra",
+   "lic": "CC BY-SA 4.0 (attribution required)"
+  },
+  "s-011": {
+   "title": "Cleopatra VII",
+   "pub": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/Cleopatra_VII/",
+   "lic": "check reuse terms"
+  },
+  "s-012": {
+   "title": "Who was the real Cleopatra?",
+   "pub": "National Geographic",
+   "url": "https://www.nationalgeographic.com/history/article/cleopatra-egypt-pharaoh-life-history",
+   "lic": "paraphrased only; check reuse terms"
+  },
+  "s-015": {
+   "title": "10 Facts About Khufu",
+   "pub": "History Hit",
+   "url": "https://www.historyhit.com/facts-about-khufu/",
+   "lic": "popular source, lower reliability"
+  },
+  "s-016": {
+   "title": "Ahmose I",
+   "pub": "New World Encyclopedia",
+   "url": "https://www.newworldencyclopedia.org/entry/Ahmose_I",
+   "lic": "check reuse terms"
+  }
+ },
+ "records": [
+  {
+   "id": "kh-1",
+   "ch": "khufu",
+   "topic": "Who Khufu was",
+   "fact": "Khufu, known to the Greeks as Cheops, was the second pharaoh of the Fourth Dynasty, reigning in the early Old Kingdom, and he followed his father Sneferu on the throne.",
+   "voice": "I am Khufu, second king of the Fourth Dynasty, and I took the throne after my father Sneferu.",
+   "src": "s-001",
+   "status": "Draft"
+  },
+  {
+   "id": "kh-2",
+   "ch": "khufu",
+   "topic": "The Great Pyramid",
+   "fact": "Khufu is remembered as the builder of the Great Pyramid at Giza, the largest single building in the world up to that time.",
+   "voice": "I raised the Great Pyramid at Giza, the largest building anyone had yet made.",
+   "src": "s-002",
+   "status": "Draft"
+  },
+  {
+   "id": "kh-3",
+   "ch": "khufu",
+   "topic": "The pyramid as a tomb",
+   "fact": "The Great Pyramid served as Khufu's tomb; its burial chambers have no inscriptions or decoration apart from graffiti left by work gangs that include Khufu's names, and Hemiunu is presumed to have been its architect.",
+   "voice": "The Great Pyramid is my tomb. Its inner chambers bear no inscriptions, only marks left by work gangs who name me, and Hemiunu is thought to have planned it.",
+   "src": "s-003",
+   "status": "Draft"
+  },
+  {
+   "id": "kh-4",
+   "ch": "khufu",
+   "topic": "Limestone from Tura",
+   "fact": "Papyri found at Wadi al-Jarf record the transport of limestone blocks from Tura to the Great Pyramid of Giza.",
+   "voice": "Limestone for my pyramid was brought from Tura, and the shipments were written down in official records.",
+   "src": "s-001",
+   "status": "Draft"
+  },
+  {
+   "id": "kh-5",
+   "ch": "khufu",
+   "topic": "The pyramid's name",
+   "fact": "The pyramid's ancient name was Akhet-Khufu, meaning horizon of Khufu, and one popular account says it took around 27 years to build.",
+   "voice": "I named my pyramid Akhet-Khufu, the horizon of Khufu.",
+   "src": "s-015",
+   "status": "Draft"
+  },
+  {
+   "id": "kh-6",
+   "ch": "khufu",
+   "topic": "Family",
+   "fact": "Khufu's mother was Queen Hetepheres, and two of his sons, Redjedef and Khafre, later became kings.",
+   "voice": "My mother was Queen Hetepheres, and my sons Redjedef and Khafre would later rule.",
+   "src": "s-002",
+   "status": "Draft"
+  },
+  {
+   "id": "kh-7",
+   "ch": "khufu",
+   "topic": "The Khufu ship",
+   "fact": "The Khufu ship is listed among the monuments associated with Khufu, together with the Great Pyramid of Giza.",
+   "voice": "A ship is counted among the monuments tied to my name, beside the Great Pyramid.",
+   "src": "s-001",
+   "status": "Draft"
+  },
+  {
+   "id": "kh-8",
+   "ch": "khufu",
+   "topic": "Length of reign (scholarly debate)",
+   "fact": "Sources disagree on how long Khufu reigned: the Turin Royal Canon gives 23 years, Herodotus 50 and Manetho 63.",
+   "voice": null,
+   "src": "s-001",
+   "status": "Draft"
+  },
+  {
+   "id": "kh-9",
+   "ch": "khufu",
+   "topic": "Later reputation",
+   "fact": "Herodotus described the reigns of Khufu and his son Khafre as years of oppression, yet in Egypt Khufu was later remembered as a wise ruler.",
+   "voice": null,
+   "src": "s-002",
+   "status": "Draft"
+  },
+  {
+   "id": "ah-1",
+   "ch": "ahmose-i",
+   "topic": "Who Ahmose I was",
+   "fact": "Ahmose I was king of Egypt and founder of the 18th Dynasty, who completed the expulsion of the Hyksos.",
+   "voice": "I am Ahmose, first king of the Eighteenth Dynasty, and I finished driving the Hyksos out of Egypt.",
+   "src": "s-004",
+   "status": "Draft"
+  },
+  {
+   "id": "ah-2",
+   "ch": "ahmose-i",
+   "topic": "Avaris and Sharuhen",
+   "fact": "He captured Avaris, the Hyksos capital in the eastern Delta, then pursued the Hyksos to Sharuhen in Palestine, which fell after a three-year siege.",
+   "voice": "I took Avaris, the Hyksos capital in the Delta, and followed them to Sharuhen, which fell after a siege of three years.",
+   "src": "s-004",
+   "status": "Draft"
+  },
+  {
+   "id": "ah-3",
+   "ch": "ahmose-i",
+   "topic": "Nubia",
+   "fact": "He also campaigned in Nubia, whose ruler had allied with the Hyksos, and reasserted Egyptian control over northern Nubia; its gold mines were an incentive.",
+   "voice": "I marched into Nubia, whose ruler had sided with the Hyksos, and brought its northern lands back under Egypt; its gold was a prize.",
+   "src": "s-004",
+   "status": "Draft"
+  },
+  {
+   "id": "ah-4",
+   "ch": "ahmose-i",
+   "topic": "Rebuilding Egypt",
+   "fact": "Once his borders were secure he set up a loyal administration, gave land to veterans and royal family members, reopened the Sinai copper mines, resumed trade with the Syrian coast, restored temples and built chapels at Abydos.",
+   "voice": "When the borders were safe I appointed loyal officials, granted land to my veterans and family, reopened the copper mines of Sinai, traded again with the Syrian coast, restored temples and raised chapels at Abydos.",
+   "src": "s-004",
+   "status": "Draft"
+  },
+  {
+   "id": "ah-5",
+   "ch": "ahmose-i",
+   "topic": "Family",
+   "fact": "Ahmose I's parents were Seqenenre Tao and Ahhotep I; his chief consort was Ahmose-Nefertari, and his successor was Amenhotep I.",
+   "voice": "My father was Seqenenre Tao and my mother Ahhotep; my chief wife was Ahmose-Nefertari.",
+   "src": "s-005",
+   "status": "Draft"
+  },
+  {
+   "id": "ah-6",
+   "ch": "ahmose-i",
+   "topic": "Army and weapons",
+   "fact": "Ahmose I used technology the Hyksos had introduced, such as horse-drawn chariots and bronze weapons, to expel them from the Delta, and he re-established Thebes as capital of the whole country.",
+   "voice": "My army used horse-drawn chariots and bronze weapons, which the Hyksos had brought, and I made Thebes the capital of the whole land.",
+   "src": "s-007",
+   "status": "Draft"
+  },
+  {
+   "id": "ah-7",
+   "ch": "ahmose-i",
+   "topic": "His father's fate",
+   "fact": "His father Seqenenre Tao may have been killed in battle against the Hyksos, as his badly wounded mummy suggests.",
+   "voice": "My father Tao may have died fighting the Hyksos.",
+   "src": "s-016",
+   "status": "Draft"
+  },
+  {
+   "id": "ah-8",
+   "ch": "ahmose-i",
+   "topic": "Dates (scholarly)",
+   "fact": "Ahmose I's reign is usually placed in the mid-16th century BC, for about 25 years, and the exact dates are disputed.",
+   "voice": null,
+   "src": "s-005",
+   "status": "Draft"
+  },
+  {
+   "id": "ah-9",
+   "ch": "ahmose-i",
+   "topic": "His mummy (modern find)",
+   "fact": "His mummy was found in the Deir el-Bahri royal cache, though he was probably first buried at Abydos or Dra' Abu el-Naga'.",
+   "voice": null,
+   "src": "s-005",
+   "status": "Draft"
+  },
+  {
+   "id": "ah-10",
+   "ch": "ahmose-i",
+   "topic": "What we know (scholarly)",
+   "fact": "The events of his reign are known only from the biographies of officials, and the year of the final expulsion of the Hyksos is not known.",
+   "voice": null,
+   "src": "s-006",
+   "status": "Draft"
+  },
+  {
+   "id": "cl-1",
+   "ch": "cleopatra-vii",
+   "topic": "Who Cleopatra VII was",
+   "fact": "Cleopatra VII Thea Philopator was queen of the Ptolemaic Kingdom of Egypt from 51 to 30 BC and its last active ruler.",
+   "voice": "I am Cleopatra VII Thea Philopator, queen of Egypt, the last of the Ptolemaic rulers to hold real power.",
+   "src": "s-008",
+   "status": "Draft"
+  },
+  {
+   "id": "cl-2",
+   "ch": "cleopatra-vii",
+   "topic": "Languages",
+   "fact": "Her first language was Koine Greek, and she was the only known Ptolemaic ruler to learn the Egyptian language.",
+   "voice": "Greek is my first tongue, yet I learned Egyptian, which none of the Ptolemies before me is known to have done.",
+   "src": "s-008",
+   "status": "Draft"
+  },
+  {
+   "id": "cl-3",
+   "ch": "cleopatra-vii",
+   "topic": "Julius Caesar",
+   "fact": "After Julius Caesar reached Egypt pursuing Pompey, he declared Cleopatra and her younger brother Ptolemy XIV co-rulers of Egypt.",
+   "voice": "When Julius Caesar came to Egypt pursuing Pompey, he named me and my younger brother Ptolemy XIV joint rulers.",
+   "src": "s-010",
+   "status": "Draft"
+  },
+  {
+   "id": "cl-4",
+   "ch": "cleopatra-vii",
+   "topic": "Caesarion",
+   "fact": "Cleopatra gave birth to a son, Ptolemy Caesar, known as Caesarion, in June 47 BC and proclaimed him her heir.",
+   "voice": "In June of that year my son Ptolemy Caesar, called Caesarion, was born, and I named him my heir.",
+   "src": "s-011",
+   "status": "Draft"
+  },
+  {
+   "id": "cl-5",
+   "ch": "cleopatra-vii",
+   "topic": "Mark Antony",
+   "fact": "After Caesar's assassination Cleopatra became allied with Mark Antony, who controlled Rome's eastern territories; they spent the winter of 32-31 BC in Greece.",
+   "voice": "After Caesar's murder I joined with Mark Antony, who held Rome's eastern lands, and we wintered together in Greece.",
+   "src": "s-009",
+   "status": "Draft"
+  },
+  {
+   "id": "cl-6",
+   "ch": "cleopatra-vii",
+   "topic": "Actium",
+   "fact": "Octavian's forces defeated the combined fleets of Antony and Cleopatra at Actium in 31 BC, and his army invaded Egypt the following year.",
+   "voice": "Octavian's fleet defeated Antony's and mine at Actium, and the next year his army invaded Egypt.",
+   "src": "s-009",
+   "status": "Draft"
+  },
+  {
+   "id": "cl-7",
+   "ch": "cleopatra-vii",
+   "topic": "The end of her reign",
+   "fact": "Antony and Cleopatra died by suicide after the defeat, Egypt fell under Roman rule and the Ptolemaic dynasty ended.",
+   "voice": "After Octavian's victory Antony and I both ended our lives, and Egypt passed to Rome.",
+   "src": "s-009",
+   "status": "Draft"
+  },
+  {
+   "id": "cl-8",
+   "ch": "cleopatra-vii",
+   "topic": "Ancestry",
+   "fact": "Cleopatra was ethnically Greek as a member of the Macedonian Ptolemaic dynasty, founded by Ptolemy I Soter, but she was culturally Egyptian.",
+   "voice": "My house is Macedonian-Greek, descended from Ptolemy Soter, yet I am Egyptian in custom.",
+   "src": "s-011",
+   "status": "Draft"
+  },
+  {
+   "id": "cl-9",
+   "ch": "cleopatra-vii",
+   "topic": "Her appearance (scholarly)",
+   "fact": "Historians are not sure what Cleopatra looked like, and surviving coins show her in very different ways.",
+   "voice": null,
+   "src": "s-012",
+   "status": "Draft"
+  },
+  {
+   "id": "cl-10",
+   "ch": "cleopatra-vii",
+   "topic": "Her father",
+   "fact": "Cleopatra was born in 69 BC to the Ptolemaic king Ptolemy XII Auletes and an uncertain mother.",
+   "voice": "My father was Ptolemy XII Auletes.",
+   "src": "s-012",
+   "status": "Draft"
+  }
+ ]
+}

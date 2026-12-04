@@ -1,0 +1,27 @@
+:root {
+  --gem-bg: #f8f5ee;
+  --gem-bg-alt: #ede5d4;
+  --gem-bg-notice: #f4ebdd;
+  --gem-surface: #ffffff;
+  --gem-surface-muted: #f8f3e9;
+  --gem-border: #e4dac6;
+  --gem-border-strong: #cdbfa4;
+  --gem-ink: #1f2933;
+  --gem-ink-muted: #66727d;
+  --gem-gold: #b58a3a;
+  --gem-gold-dark: #8a6626;
+  --gem-navy: #1e3a5a;
+  --gem-allow-bg: #e9efdd;
+  --gem-allow-ink: #4d6b2f;
+  --gem-caution-bg: #fbf0d6;
+  --gem-caution-ink: #8a6626;
+  --gem-block-bg: #f8dcd8;
+  --gem-block-ink: #9b2c2c;
+  --gem-radius: 10px;
+  --gem-radius-sm: 6px;
+  --gem-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --gem-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --gem-mono: ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --gem-eyebrow-size: 0.72rem;
+  --gem-eyebrow-spacing: 0.12em;
+}

@@ -1,0 +1,19 @@
+{
+  "pnm_collection_id": 266,
+  "short_name": "GEM",
+  "full_name": "Grand Egyptian Museum",
+  "name_local": "المتحف المصري الكبير",
+  "location": "Cairo",
+  "inscribed_objects_in_database": 252,
+  "list_rows": 253,
+  "unique_objects_extracted": 252,
+  "website": "https://www.visit-gem.com/en/home",
+  "references": {
+    "trismegistos_collection_id": "4356",
+    "thot_id": "thot-4030"
+  },
+  "source_url": "https://pnm.uni-mainz.de/collection/266",
+  "license": "CC BY 4.0 — Persons and Names of the Middle Kingdom and early New Kingdom (PNM), A. Ilin-Tomich, Johannes Gutenberg University Mainz, https://pnm.uni-mainz.de, doi:10.5281/zenodo.1411391",
+  "retrieved_at": "2026-11-27T09:11:56.710Z",
+  "transliteration_note": "Names, titles and owners are in Egyptological transliteration (Unicode: ꜣ ꜥ ḥ ḫ ẖ š ḏ ṯ ⸗). Dates use Egyptological dynasty/reign notation; SIP = Second Intermediate Period, MFR = Middle Egypt/Fayum region code used by PNM."
+}

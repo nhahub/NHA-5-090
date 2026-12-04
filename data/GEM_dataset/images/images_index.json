@@ -1,0 +1,307 @@
+{
+  "count": 43,
+  "rights": "© Grand Egyptian Museum; no open licence stated. Internal project use; confirm rights before publishing.",
+  "images": [
+    {
+      "local_path": "images/gem/themes/hanging-obelisk__the-hanging-obelisk.jpg",
+      "source_url": "https://cdn.gem.eg/media/4272/untitled-2.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 528858,
+      "sha256": "7827af6194c56d9e86f077a94fe3d138d9faa78525abf42212ba0cb49312299a"
+    },
+    {
+      "local_path": "images/gem/themes/grand-hall__grand-hall.jpg",
+      "source_url": "https://cdn.gem.eg/media/4807/grand-hall.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 356308,
+      "sha256": "925c495c5511d9790ff7c6827ff97bd48164fa2a1ccfabdbe0f0aba1e6419ab9"
+    },
+    {
+      "local_path": "images/gem/themes/grand-stairs__royal-image.jpg",
+      "source_url": "https://cdn.gem.eg/media/2928/royal-image.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 113775,
+      "sha256": "af1c541035eae95a6b149f990b4ac92e2b87f70ef58fb50aba3c311e82118528"
+    },
+    {
+      "local_path": "images/gem/themes/grand-stairs__divine-houses.jpg",
+      "source_url": "https://cdn.gem.eg/media/2927/diving-house.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 101010,
+      "sha256": "4b765603094c33f0b5fca4c359cb5d7e01d006b34e718190892dbf5ef765a45e"
+    },
+    {
+      "local_path": "images/gem/themes/grand-stairs__gods-and-kings.jpg",
+      "source_url": "https://cdn.gem.eg/media/2925/gods-kings.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 227281,
+      "sha256": "05012603492019cf9ac3a79d2f4e9ea511ffbfc66ba839871fd31c8ffd1ceb42"
+    },
+    {
+      "local_path": "images/gem/themes/grand-stairs__journey-to-eternity.jpg",
+      "source_url": "https://cdn.gem.eg/media/2926/jouney-to-eler.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 194067,
+      "sha256": "4e4aadc2bac79ce927c908301f5a35417d8b7e519adb6e55a70f417d6d1f098d"
+    },
+    {
+      "local_path": "images/gem/themes/tutankhamun-galleries__discovery.jpg",
+      "source_url": "https://cdn.gem.eg/media/2916/discovery.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 89998,
+      "sha256": "b8daf6d7fcc051180eef69cf3a5b753e03fe5033212e8e948776005b8ca67949"
+    },
+    {
+      "local_path": "images/gem/themes/tutankhamun-galleries__identity.jpg",
+      "source_url": "https://cdn.gem.eg/media/3263/identity.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 165358,
+      "sha256": "d8d77086db60c06736f587ea1a317b295322c5906dbced835759adac45c06ac2"
+    },
+    {
+      "local_path": "images/gem/themes/tutankhamun-galleries__funeral.jpg",
+      "source_url": "https://cdn.gem.eg/media/3265/funeral.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 194335,
+      "sha256": "470b35847536d46e755af1ee1833adaeac465cf43c79ebb9eb761ea8e65e01ae"
+    },
+    {
+      "local_path": "images/gem/themes/tutankhamun-galleries__lifestyle.jpg",
+      "source_url": "https://cdn.gem.eg/media/3266/life-style.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 182033,
+      "sha256": "04c4fab219c03bbb8c3f6dd4763f88f09ca945d775657312065b97e5b26f1a8a"
+    },
+    {
+      "local_path": "images/gem/themes/tutankhamun-galleries__rebirth.jpg",
+      "source_url": "https://cdn.gem.eg/media/3264/rebirth.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 107275,
+      "sha256": "288a312cf1ccdc9363c806b8d1f7cc4e912291b11f883422af8e6e7c59c5cead"
+    },
+    {
+      "local_path": "images/gem/themes/main-galleries__society.jpg",
+      "source_url": "https://cdn.gem.eg/media/4582/socity1180.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 174584,
+      "sha256": "ec2f28f682f1306e73768460366d54b90637c4b1dc37418f1b3791aac0802951"
+    },
+    {
+      "local_path": "images/gem/themes/main-galleries__kingship.jpg",
+      "source_url": "https://cdn.gem.eg/media/4581/kingship.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 328230,
+      "sha256": "7432e1d6146198332722c8a33fd2ff494ff9f99d7a6f1d8ef89b5d4e5dc8bd1f"
+    },
+    {
+      "local_path": "images/gem/themes/main-galleries__beliefs.jpg",
+      "source_url": "https://cdn.gem.eg/media/4580/beliefs.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 394433,
+      "sha256": "3e313c0adf014a8f3edcf3e03d07a43f37ac7cf091ddefee5781be594b317b4d"
+    },
+    {
+      "local_path": "images/gem/themes/khufus-boats-museum__khufus-boats-museum.jpg",
+      "source_url": "https://cdn.gem.eg/media/4415/khufus-boats-museum.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 616108,
+      "sha256": "8c511ec4e6519ef815a955324001233601f455fc25657635bd3bf8ab0479a4a0"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-00001_colossal-statue-of-ramesses-ii_1.jpg",
+      "source_url": "https://cdn.gem.eg/media/3464/colossal-statue-of-ramesses-ii.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 12973684,
+      "sha256": "92dec7d3198b8b80bdd280a052306215bfe480a5a34b761333e23d019f4469a1"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-00008_the-golden-burial-mask-of-tutankhamun_1.jpg",
+      "source_url": "https://cdn.gem.eg/media/5424/golden-mask.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 320850,
+      "sha256": "3ea5bbebeb8d86868189f6f0e20898423f841097379cbb91f668a34a133354ae"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-00008_the-golden-burial-mask-of-tutankhamun_2.jpg",
+      "source_url": "https://cdn.gem.eg/media/5432/golden-mask.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 351223,
+      "sha256": "b5a8390bcd4fa53d55858629710f360c613137e124d38b16ae7cb13169dccc09"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-00017_royal-diadem_1.jpg",
+      "source_url": "https://cdn.gem.eg/media/4639/royal.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 311266,
+      "sha256": "0ab0c612224021f03fafda6dc18b1d6aecba9aad09463cc5421d6de205b584d9"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-00047_fancy-perfume-vase_1.jpg",
+      "source_url": "https://cdn.gem.eg/media/4638/026a0210-5.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 340049,
+      "sha256": "0e0e73e9b57450e588ddef3b28d93073b236db11d5b6d451fd3284f28d52e541"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-00047_fancy-perfume-vase_2.jpg",
+      "source_url": "https://cdn.gem.eg/media/4671/026a0210-3.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 204789,
+      "sha256": "bc58fdb4ed9edd768e782d4e1b767441bf21ff3723128ba47d1fb1d3a5169b74"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-00804_model-of-funerary-boat-of-ukhhotep_1.jpg",
+      "source_url": "https://cdn.gem.eg/media/4258/804.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 180389,
+      "sha256": "438bb154e593779c01781f2181fe9c1f46a1edea2b1809dcee3809da55db2c83"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-02375_statuette-of-a-falcon_1.jpg",
+      "source_url": "https://cdn.gem.eg/media/4208/gem2375-1.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 209105,
+      "sha256": "6bf550531ca1965079c23fc11128c809044746062a72082a6d57897fcaa2bc67"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-02375_statuette-of-a-falcon_2.jpg",
+      "source_url": "https://cdn.gem.eg/media/4513/gem2375-4.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 221782,
+      "sha256": "2d54b85195dc33aa9d3a031d796efcf928910b163f3be9d6080c4ff3ceaa79b0"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-02555_necklace-with-ornaments-and-pendant_1.jpg",
+      "source_url": "https://cdn.gem.eg/media/4368/2555-1.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 192520,
+      "sha256": "0476c57c8e3a13e595b163aaa9f6e51fa2254e27dba0d1daa8341d58aeec2e10"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-02564_a-gilt-hawk-figure-dendera-treasure-hoards_1.jpg",
+      "source_url": "https://cdn.gem.eg/media/4760/gem2564.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 154771,
+      "sha256": "dc61e90cf6cdaf245d3695a2b33d6b9d314fb47d5f32ec68578b82d2fde7076e"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-04573_golden-throne_1.jpg",
+      "source_url": "https://cdn.gem.eg/media/4641/gem4573-golden-throne.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 268526,
+      "sha256": "0170d99346938e4bf9838a0b50a1af8e1bee8b14c106b3ac40642b1436a190f2"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-04573_golden-throne_2.jpg",
+      "source_url": "https://cdn.gem.eg/media/4658/1-golden-throne.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 262456,
+      "sha256": "58618e06393276ee71a4b682c7637e5f0603b698458772b01f15873590e0dac9"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-04573_golden-throne_3.jpg",
+      "source_url": "https://cdn.gem.eg/media/4666/5-golden-throne.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 544121,
+      "sha256": "0ab4e14f2c9b90fee8a080fe44c26dad0470bb3e8a633e98b30e7ad41e71da3b"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-04573_golden-throne_4.jpg",
+      "source_url": "https://cdn.gem.eg/media/4679/11.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 472869,
+      "sha256": "e711a5eb775f6d23b83887b1ac9ba21e41e1a9020456ece23cc0020db9a45470"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-04573_golden-throne_5.jpg",
+      "source_url": "https://cdn.gem.eg/media/4680/13.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 344672,
+      "sha256": "1d748eedf83ffd9ad9c8ba5edfa115e5cf5027316221fea9e1447133cd54fde5"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-04701_pyramidion-of-an-obelisk-of-queen-hatshepsut_1.jpg",
+      "source_url": "https://cdn.gem.eg/media/4723/4701.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 245219,
+      "sha256": "d8341cbac2c2ab1871f981e367652f9af7889fe9f55d9503bef7c9ff9e0f40a0"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-09276_mirror-of-mesehti_1.jpg",
+      "source_url": "https://cdn.gem.eg/media/4140/gem9276-1.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 203873,
+      "sha256": "c0e0149c51c838dd7ecaeaf63cf91bb7d902f2d12a510703efa7048853674b90"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-21331_obelisk-of-king-ramesses-ii_1.jpg",
+      "source_url": "https://cdn.gem.eg/media/5014/obelisk.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 752919,
+      "sha256": "bfa3e864a2717696e3320ceb48ac32bdfd3fce3bd1d7e76d58b2389d1e6b4f31"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-21359_hathor-capital_1.jpg",
+      "source_url": "https://cdn.gem.eg/media/4724/21359.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 292114,
+      "sha256": "ed031e6b9c1c528ab49abb29e3bf8140947f4412429af342fdb6ab1ddf8e10a3"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-22711_column-of-king-merenptah_1.jpg",
+      "source_url": "https://cdn.gem.eg/media/5026/column-of-king-merenptah.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 680721,
+      "sha256": "63461fe7ec403fc98dabc75d2499e624f2ffc736eb9188e2bed90808b2aaa96c"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-39209_mummy-mask-of-mesehti_1.jpg",
+      "source_url": "https://cdn.gem.eg/media/4073/gem39209-1.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 278188,
+      "sha256": "8f4303b97a754d8cdc7e4cb0eabc07a76f41342510c790d3c9ef3cd3aa30e439"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-39209_mummy-mask-of-mesehti_2.jpg",
+      "source_url": "https://cdn.gem.eg/media/5619/untitled-2.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 207471,
+      "sha256": "7a6f875d613ef2fe16df866c79789b0096b4a79dd88fa07dc950c41a2f891b57"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-39209_mummy-mask-of-mesehti_3.jpg",
+      "source_url": "https://cdn.gem.eg/media/5641/untitled-3.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 279887,
+      "sha256": "4bd228a520ec48690b446ca15d418fbf10a14fa1977671526375b1137b05e13d"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-45251_seated-statue-of-goddess-sekhmet_1.jpg",
+      "source_url": "https://cdn.gem.eg/media/4725/45251.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 178295,
+      "sha256": "432918136102f549a3eeb96a2fb152a4dc482b5b94cb85bd94159afa67b2b446"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-45815_statue-of-god-ptah-king-ramesses-ii-and-sekhmet_1.jpg",
+      "source_url": "https://cdn.gem.eg/media/4728/45815.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 248778,
+      "sha256": "33db3ada8da59706e2ea3e89b7d95320397153f01070f427cd3200fb4378f005"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-48136_colossus-of-a-ptolemaic-king-1_1.jpg",
+      "source_url": "https://cdn.gem.eg/media/5015/king.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 798996,
+      "sha256": "b73080e9df28d1e69b8f69d69b3c9e50e5c3b78bb5567ccd89aba73cfdab03a0"
+    },
+    {
+      "local_path": "images/gem/artefacts/gem-48137_colossus-of-a-ptolemaic-queen_1.jpg",
+      "source_url": "https://cdn.gem.eg/media/5016/queen.jpeg",
+      "mime": "image/jpeg",
+      "bytes": 791139,
+      "sha256": "34fbdba5b2d23093dc254b7ceb4bd4e977af62b4c92d70cfd930c1732c1c41d6"
+    }
+  ]
+}
